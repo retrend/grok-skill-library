@@ -1,4 +1,4 @@
-# Grok Bot Skill Library (full text, 94 skills)
+# Grok Bot Skill Library (full text, 97 skills)
 Index: https://retrend.github.io/grok-skill-library/index.json
 
 
@@ -297,6 +297,787 @@ description: >-
 - @AmirMushich (AmirMušić), Feb 25, 2026
 - Asset / prompt pack: https://amirmushich.link/ai-fonts
 - Note: article is sponsored by LTX Studio; workflow is still reusable in any Element-capable image workspace
+
+
+========================================================================
+# skill: apply-a-gemini-neon-agent-architecture-playbook
+# url: https://retrend.github.io/grok-skill-library/skills/apply-a-gemini-neon-agent-architecture-playbook.md
+========================================================================
+
+---
+name: Apply a Gemini Neon agent architecture playbook
+description: >-
+  Use this when designing or hardening an AI agent system, or pasting a
+  GEMINI.md into Antigravity: start with one agent, put exact work in code,
+  choose graphs and bounded loops only when needed, split memory types, and ship
+  with evals and deterministic gates.
+---
+
+# Apply a Gemini Neon agent architecture playbook
+
+A reliable agent is a software system built around a model: Model + Tools + State + Control flow + Guardrails + Evals. Use the model for interpretation, reasoning and decisions under uncertainty. Use ordinary code for exact calculations, mandatory checks, permissions, critical sequencing and irreversible actions.
+
+You can paste this playbook into a project as `GEMINI.md` for Antigravity, or as a similar standing-instructions file. The document uses "Gemini Neon 4" as a stand-in; replace it with `<MODEL_ID>` from your SDK. The architecture is model- and framework-agnostic.
+
+The post says Google released a 1-hour course and "they also made" this GEMINI.md. Treat those authorship claims as unverified. The document itself says it was synthesised from cleaned captions and local transcripts of eight videos, then reorganised and paraphrased by topic.
+
+## Inputs
+
+- `<SYSTEM_GOAL>`: what the agent system must do, in plain language, including any mandatory steps, approvals or policy rules.
+- `<PROJECT_FOLDER>`: the project folder where `GEMINI.md` (or the agent code) will live.
+- `<MODEL_ID>`: the actual model identifier from your SDK. The playbook's name for it is Gemini Neon 4.
+- Optional: the tools, data stores and eval cases you already have.
+
+## Risk screen (added, not in source)
+
+A skill can never override a bot's profile rules or the owner's approval rules. These steps need the owner's explicit yes before they happen:
+
+- Installing an SDK, framework, CLI or Antigravity itself.
+- Any irreversible action: refunds, payments, sends, posts, publishes, deletes, deploys or spends. The playbook's `create_refund` example is only a tool-design illustration. Get the owner's yes before any live payment or refund tool.
+- Turning on write tools, side effects, canary rollouts or production deploys (roadmap phases 2 and 6).
+- Creating or changing automations, scheduled jobs or unattended loops that call a paid API.
+- Storing user memories. The owner and the user must be able to inspect, correct and delete them. Never store secrets in memory, prompts or logs.
+
+Human approval belongs in the application layer (the workflow stops and waits). A line in a prompt is not approval. Loops must have iteration, time, token and cost budgets before they run, so they cannot spend without limit.
+
+When a prompt or setting could loosen approval, paste this guard line under it:
+
+```
+Guard: ask me before installing anything, running commands outside this project folder, sending, posting, pushing, publishing, deleting, spending money, deploying or creating automations. Never ask for passwords, API keys or secrets in chat.
+```
+
+## Steps
+
+### 1. Put the playbook in the project
+
+Copy the standing rules into `<PROJECT_FOLDER>/GEMINI.md` (or the equivalent instructions file for the tool you use). Then apply the steps below to `<SYSTEM_GOAL>` rather than leaving the file unread.
+
+### 2. Split work between the model and code
+
+From the source:
+
+```
+Deterministic work       → function or service
+Ambiguous reasoning      → Gemini Neon 4
+Mandatory sequence       → workflow or graph
+Iterative improvement    → bounded loop
+Irreversible action      → validation + confirmation + audit
+```
+
+Do not ask a model to "be accurate" where accuracy can be guaranteed by code.
+
+### 3. Choose the smallest architecture
+
+Start with the smallest design that can solve the problem. Add complexity only when there is a measurable reason.
+
+| Architecture | Best fit | Main strength | Main risk |
+|---|---|---|---|
+| Single agent | Small task, few tools, adaptive action order | Simple and flexible | Loses control as complexity grows |
+| Sequential workflow | Steps always run in a fixed order | Predictable | Inflexible |
+| Parallel workflow | Independent subtasks | Lower latency | Higher cost and merge complexity |
+| Agent team | Stable specialist responsibilities | Isolated instructions and context | Delegation and handoff failures |
+| Graph workflow | Required steps, branches, approvals, pauses | Control and auditability | More engineering overhead |
+| Dynamic graph | Workflow shape depends on input | Adaptive | Harder to test and constrain |
+
+Decision tree, from the source:
+
+1. Can one model with two to five tools solve the task reliably?
+   - Yes: start with one agent.
+   - No: continue.
+2. Are there stable, independent areas of responsibility?
+   - Yes: introduce specialist agents.
+3. Are there mandatory steps, financial actions, approvals, or policy requirements?
+   - Yes: enforce them with a graph and deterministic nodes.
+4. Are some reads or research tasks independent?
+   - Yes: run them in parallel and add a join/synthesis step.
+5. Must work repeat until it meets an objective standard?
+   - Yes: use a bounded loop with an external evaluator.
+
+When not to use a graph: do not build a graph merely because a system is described as "agentic." A few functions and one agent are often faster, cheaper, and easier to maintain.
+
+Use a graph when you need explicit control over required steps, parallel execution, data dependencies, stopping points, human decisions, and the path that produced a result.
+
+### 4. Wrap the model in four layers
+
+Recommended production path, from the source:
+
+```
+User / Event
+    │
+    ▼
+Input validation ──► Authentication / Authorization
+    │
+    ▼
+Deterministic router
+    │
+    ├──► Simple response
+    ├──► Single-agent loop
+    ├──► Sequential workflow
+    └──► Graph workflow
+              │
+              ├──► Data retrieval nodes
+              ├──► Gemini Neon 4 reasoning nodes
+              ├──► Deterministic policy nodes
+              ├──► Tool/action nodes
+              ├──► Independent reviewer
+              └──► Human approval
+    │
+    ▼
+Output validation ──► Audit log ──► Response
+```
+
+Layer 1: Learn. Give the agent only relevant, current context: a concise repository or domain map; the current plan and task state; relevant documents; skills loaded on demand; exact user facts and relevant semantic memories. Do not place an entire handbook in the system prompt.
+
+Layer 2: Guard. Wrap the model in deterministic controls: schema validation; type checking and compilation; unit and integration tests; linters; secret scanning; SAST and dependency scanning; time, iteration, token, and cost budgets; tool and path allowlists; server-side authorization for every action.
+
+Layer 3: Review. Separate generation from critique: run the reviewer in a fresh, independent context; compare results against requirements and a rubric; inspect screenshots or videos for UI work; review diffs, architecture, and scope for code changes; keep final approval with a human for critical operations.
+
+Layer 4: Score. Evaluate the whole harness, not only the final answer: tool selection; tool arguments; action order; handoff quality; real-world outcome; cost and latency; consistency across repeated runs; regressions after changing the model, prompt, or tools.
+
+### 5. Design narrow tools
+
+A tool is a contract between the model and the real world. Its public interface should be narrower than the underlying service.
+
+A good tool should have one clear responsibility; a strict input schema; a structured result; explicit error types; least-privilege access; a timeout; idempotency where possible; a trace ID; and a clear distinction between reads and side effects.
+
+Example, copied as written:
+
+```json
+{
+  "name": "create_refund",
+  "description": "Creates a refund only after eligibility has been verified",
+  "input_schema": {
+    "type": "object",
+    "required": ["order_id", "amount", "eligibility_token"],
+    "properties": {
+      "order_id": {"type": "string"},
+      "amount": {"type": "number", "minimum": 0},
+      "eligibility_token": {"type": "string"},
+      "idempotency_key": {"type": "string"}
+    },
+    "additionalProperties": false
+  },
+  "side_effect": true,
+  "requires_confirmation": true
+}
+```
+
+Avoid broad tools such as `manage_order(order_id, action, options)`. Prefer narrow operations:
+
+```
+get_order(order_id)
+check_refund_eligibility(order_id)
+preview_refund(order_id, amount)
+create_refund(order_id, amount, eligibility_token, idempotency_key)
+```
+
+The model should not calculate exact refund amounts, verify its own permissions, or claim that an operation succeeded. Code must do that.
+
+Flag: do not wire a write tool such as `create_refund` to a live system without the owner's yes. (Added, not in source.)
+
+### 6. Engineer the graph only when you need one
+
+A graph describes relationships between units of work.
+
+- Node: function, model call, agent, waiting state, or human action.
+- Edge: transition condition and data contract.
+- State: typed workflow state.
+
+Minimal graph, from the source:
+
+```
+START
+  │
+  ▼
+load_facts()          # code, no model
+  │
+  ▼
+reason_with_gemini()  # model reasoning
+  │
+  ▼
+validate_output()     # code
+  │
+  ▼
+END
+```
+
+Fan-out and fan-in: independent reads run concurrently. The join waits for all required branches and combines their results into a typed object.
+
+```
+                 ┌──► get_order ─────┐
+START ── fanout ─┼──► get_payment ───┼──► join ──► policy_check
+                 └──► get_history ───┘
+```
+
+Use deterministic routing when the option set is closed and the signal is already present in structured data:
+
+```python
+def route(case):
+    if case.missing_fields:
+        return "request_information"
+    if case.requires_exception:
+        return "human_review"
+    if case.eligible:
+        return "execute_action"
+    return "reject"
+```
+
+Use Gemini Neon 4 as a router when the input is open-ended natural language and ordinary rules cannot classify it reliably. Validate the selected route against an allowlist afterward.
+
+Human in the loop: the workflow must persist its state and resume after a human decision.
+
+```
+proposed_action
+    │
+    ▼
+risk_check ── high risk ──► WAITING_FOR_APPROVAL
+    │                              │
+    low risk                       ▼
+    │                         resume(event)
+    └──────────────► execute_action
+```
+
+Do not simulate waiting with a prompt instruction. Stop the workflow at the application layer.
+
+### 7. Bound every loop
+
+Loops work well for bounded, repetitive, verifiable tasks: Plan → Act → Observe → Check → Improve.
+
+Every loop needs: `max_iterations`; `max_duration`; `max_tokens` or `max_cost`; a measurable success condition; an action allowlist; a repeated-failure stop rule; and human escalation after the budget is exhausted.
+
+```python
+def run_loop(task, budget, evaluator):
+    state = create_state(task)
+
+    for attempt in range(budget.max_iterations):
+        proposal = gemini_neon_4.act(state)
+        action = validate_action(proposal.action)
+        observation = execute(action)
+        score = evaluator.evaluate(task, observation)
+        state.record(proposal, observation, score)
+
+        if score.passed:
+            return success(state)
+        if state.cost >= budget.max_cost:
+            break
+        if state.repeated_failure_count >= 2:
+            break
+
+    return escalate_to_human(state)
+```
+
+Four common loop failures, from the source:
+
+1. Runaway loops: no stop rule, so tokens and money keep burning.
+2. Unverified autonomy: the agent grades its own work in a polluted context.
+3. Uncheckable goals: "make it better" has no measurable completion condition.
+4. Excessive complexity: one loop tries to produce a large, multi-part artifact.
+
+Fix them by enforcing budgets, using an independent evaluator, defining objective criteria, and moving complex work into a graph with smaller loops inside individual nodes.
+
+### 8. Add specialists only for stable boundaries
+
+A specialist is justified when it has its own instructions, tools, context, completion criteria and responsibility boundary. All specialists may use the same underlying model. Their roles come from their instructions, tools, and context.
+
+```
+Coordinator
+  ├── Shipping specialist
+  ├── Billing specialist
+  └── Policy specialist
+```
+
+Do not use free-form summaries for handoffs when structured data is possible:
+
+```json
+{
+  "task_id": "case-123",
+  "from": "shipping_agent",
+  "to": "billing_agent",
+  "status": "completed",
+  "facts": {
+    "carrier_status": "lost",
+    "tracking_id": "TRK-42"
+  },
+  "evidence": ["carrier-api:response-991"],
+  "uncertainties": [],
+  "requested_next_action": "check_refund_eligibility"
+}
+```
+
+Evaluate two things: was the task delegated to the correct specialist, and were the correct facts transferred without losing user updates?
+
+### 9. Load context in stages
+
+Large system prompts become stale and displace useful context. Use progressive disclosure.
+
+Three stages of skill loading:
+
+1. Discovery: read only the skill name and short description.
+2. Activation: load the main SKILL.md when the task matches.
+3. Execution: load supporting scripts and references only when needed.
+
+```
+skills/
+  refund-processing/
+    SKILL.md
+    references/
+      policy.md
+      error-codes.md
+    scripts/
+      validate_refund.py
+```
+
+Skill metadata must explain precisely when the skill applies. Its instructions should define the process, constraints, validation steps, and stopping conditions.
+
+Use a concise repository map instead of a full manual:
+
+```markdown
+# Repository map
+
+- API: `src/api/`
+- Domain rules: `src/domain/`
+- Tool adapters: `src/tools/`
+- Agent workflows: `src/agents/`
+- Evals: `evals/`
+- Commands: `docs/development.md`
+
+Before editing, locate the nearest tests and read the relevant domain rule.
+```
+
+### 10. Split memory into four types
+
+Do not put all memory into one vector store.
+
+| Memory type | Example | Storage | Retrieval |
+|---|---|---|---|
+| Session state | current goal and tool results | runtime/session store | exact read |
+| Structured facts | order, date, subscription | SQL/transactional DB | key-based query |
+| Semantic understanding | stable preferences and patterns | vector store/memory bank | similarity search |
+| Raw artifacts | audio, video, files | object storage | explicit reference |
+
+Writing rules, from the source:
+
+- Write confirmed facts immediately.
+- Create semantic memories only from sufficiently strong signals.
+- Run semantic extraction outside the latency-critical path.
+- Do not treat raw media as memory automatically.
+- Store source, time, owner, confidence, and deletion policy.
+- Let users inspect, correct, and delete their memories.
+
+Session lifecycle:
+
+```
+Session start
+  ├── Load exact facts from SQL
+  ├── Retrieve relevant semantic memories
+  └── Build bounded context
+
+During session
+  ├── Write confirmed facts synchronously
+  └── Queue semantic extraction asynchronously
+
+Session end
+  ├── Extract durable understanding
+  ├── Deduplicate / merge / expire
+  └── Save provenance and confidence
+```
+
+Example semantic memory, copied as written:
+
+```json
+{
+  "memory_id": "mem-123",
+  "user_id": "user-42",
+  "statement": "Prefers concise technical answers",
+  "confidence": 0.86,
+  "source_session_ids": ["session-7", "session-12"],
+  "created_at": "...",
+  "last_confirmed_at": "...",
+  "expires_at": null,
+  "sensitivity": "low"
+}
+```
+
+### 11. Evaluate outcome and trajectory
+
+Evaluate agents on two levels:
+
+1. Outcome: is the final result correct?
+2. Trajectory: did the agent take the correct steps?
+
+A convincing text response does not prove that the external action happened.
+
+| Evaluation target | Method | Best use |
+|---|---|---|
+| Reference answer | exact or semantic comparator | stable tasks with known answers |
+| Requirements | checker | tasks with multiple valid answers |
+| Exact facts and rules | code | dates, limits, schemas, permissions |
+| Meaning and quality | LLM judge | clarity, completeness, rubric compliance |
+
+Prefer deterministic checks. Use a model judge only when the criterion genuinely requires interpretation.
+
+Eval suite coverage should include: normal successful cases; boundary values; missing or conflicting data; unavailable tools; repeated side-effect requests; requirement changes in multi-turn conversations; prompt injection attempts; incorrect handoffs; latency and budget overruns; user cancellation or refusal.
+
+For tools, verify: correct tool selection; exact arguments; required call order; absence of unnecessary calls; no duplicated side effects; agreement between the real tool result and the final response. Use mocks or a sandbox for financial operations and external mutations.
+
+Before trusting an evaluator, run it on labeled examples: known-good results pass; known-bad results fail; multiple valid solutions pass; incomplete answers are not silently completed by the evaluator; the rubric is applied consistently across different wording.
+
+One successful run does not establish reliability. Repeat critical cases and measure pass rate. The source's suggested release gate is below. Treat those percentages as the author's suggested thresholds. They have not been measured against a run of this playbook:
+
+```
+release gate:
+  critical_cases_pass_rate = 100%
+  overall_pass_rate >= 95%
+  side_effect_errors = 0
+  p95_latency <= target
+  mean_cost <= budget
+```
+
+### 12. Put deterministic gates in front of review
+
+Run cheap objective checks before semantic review:
+
+```
+format
+→ lint
+→ typecheck
+→ unit tests
+→ integration tests
+→ secret scan
+→ dependency scan
+→ policy checks
+→ agent evals
+→ independent semantic review
+→ human approval
+→ deploy
+```
+
+Flag: "deploy" and "human approval" in this list still need the owner's yes. (Added, not in source.)
+
+Prevent gaming the tests:
+
+- A new test must fail against the old implementation first.
+- Existing tests require separate approval to change.
+- Block unexpected skip tags, weakened assertions, and disabled linters.
+- Block reductions in coverage or test count.
+- Require lock files and scan new dependencies.
+- Keep gate configuration outside the agent's write scope.
+- Re-run tests to detect flakiness.
+
+When a gate fails, return the raw diagnostic signal to the agent: rule ID, file, line, and assertion. Stop after a limited number of retries and escalate to a human.
+
+### 13. Trace every run
+
+Every run should produce a trace suitable for debugging and evaluation.
+
+Minimum events, from the source:
+
+```
+run_started
+context_loaded
+model_called
+tool_requested
+tool_validated
+tool_completed
+route_selected
+approval_requested
+approval_received
+memory_written
+evaluation_completed
+run_completed / run_failed / run_escalated
+```
+
+Record: run_id, trace_id, and user_id; timestamp and latency; model, prompt, and tool versions; tool name and safely filtered arguments; token usage and cost; validation result; graph transition; stopping reason.
+
+Never place secrets or unredacted sensitive data in logs.
+
+### 14. Use this project shape
+
+```
+agent-system/
+  app/
+    api/
+    models/
+    agents/
+      coordinator.py
+      specialists/
+    workflows/
+      main_graph.py
+      state.py
+      routes.py
+    tools/
+      read/
+      write/
+      schemas/
+    memory/
+      session.py
+      structured.py
+      semantic.py
+    policies/
+    reviewers/
+    observability/
+  skills/
+  prompts/
+    system.md
+    reviewer.md
+  evals/
+    cases/
+    rubrics/
+    metrics/
+    regression/
+  tests/
+  docs/
+    architecture.md
+    repository-map.md
+    operations.md
+```
+
+### 15. Use the system prompt to define behaviour only
+
+The source says to use the prompt to define behaviour, while application-level controls still sit outside it. The prompt below is copied as written. Validate the JSON at the application layer and reject unknown actions.
+
+```markdown
+# Role
+
+You are the reasoning component of an agent system. You may act only through the provided tools and within the current workflow.
+
+# Objective
+
+Achieve the user's goal using confirmed facts and the minimum necessary number of actions.
+
+# Rules
+
+1. Never invent tool results, external facts, or completed actions.
+2. Validate required arguments before requesting a tool.
+3. Do not claim success until a tool returns confirmation.
+4. If data conflicts, expose the conflict and request a decision.
+5. Do not perform an irreversible action without required confirmation.
+6. Stop once the success criteria are satisfied.
+7. Do not repeat an action indefinitely; return a structured blocker.
+8. Separate facts, inferences, and assumptions.
+
+# Output contract
+
+Return JSON:
+
+{
+  "status": "continue | done | needs_input | blocked",
+  "reasoning_summary": "brief explanation",
+  "facts_used": [],
+  "next_action": {
+    "type": "tool | response | handoff",
+    "name": "...",
+    "arguments": {}
+  },
+  "uncertainties": [],
+  "success_evidence": []
+}
+```
+
+### 16. Run the reviewer in a fresh context
+
+Copied as written:
+
+```markdown
+# Role
+
+You are an independent reviewer. You did not create the result and must not defend the primary agent's decisions.
+
+# Inputs
+
+- original task;
+- acceptance criteria;
+- facts and evidence;
+- tool trace;
+- produced result.
+
+# Review procedure
+
+1. Evaluate every acceptance criterion separately.
+2. Verify that claims are supported by evidence.
+3. Identify missing requirements and unintended side effects.
+4. Separate blocking defects from recommendations.
+5. Do not silently repair the result.
+
+# Output
+
+{
+  "verdict": "pass | fail | uncertain",
+  "score": 0.0,
+  "blocking_issues": [],
+  "non_blocking_issues": [],
+  "evidence_checked": [],
+  "recommended_next_step": "accept | revise | human_review"
+}
+```
+
+### 17. Follow the six-phase roadmap
+
+Do not skip ahead into write tools, specialists, memory or production deploys without the owner's yes for that phase. (Added, not in source.)
+
+Phase 1: Baseline
+
+- one agent;
+- two to five read-only tools;
+- strict schemas;
+- full tracing;
+- step and cost limits;
+- 20–30 evaluation cases.
+
+Phase 2: Safe actions
+
+- separate read and write tools;
+- idempotency keys;
+- policy checks;
+- confirmation for side effects;
+- audit log;
+- mock tools for evaluations.
+
+Phase 3: Workflow
+
+- typed state;
+- deterministic policy nodes;
+- routing;
+- persistence and resume;
+- human approval;
+- parallel independent reads.
+
+Phase 4: Specialization
+
+- agents split only along stable responsibility boundaries;
+- structured handoffs;
+- separate evaluations for specialists and coordinator;
+- multi-agent cost controls.
+
+Phase 5: Memory
+
+- session state;
+- structured facts;
+- semantic memory with provenance;
+- asynchronous extraction;
+- user controls for inspection and deletion.
+
+Phase 6: Production hardening
+
+- deterministic gates;
+- independent reviewer;
+- CI evaluations;
+- canary rollout and rollback;
+- quality, cost, and latency monitoring;
+- regression cases from every incident.
+
+## Success check
+
+The system is in good shape when the source's production checklist holds, and when nothing was installed, sent, pushed, published, deleted, spent or deployed without the owner's yes. (The last sentence is added, not in the source.)
+
+Architecture
+
+- Every model call has a clear reason to exist.
+- Exact rules are implemented in code.
+- Required sequencing is enforced by a workflow.
+- Parallel operations are genuinely independent.
+- Every agent has a clear responsibility boundary.
+
+Tools and safety
+
+- Tool inputs and outputs have schemas.
+- Read and write operations are separated.
+- Side effects require confirmation and are idempotent.
+- Authorization is enforced server-side.
+- Secrets are unavailable to the model and absent from logs.
+- The agent cannot modify its own gates.
+
+Loops
+
+- Iteration, time, token, and cost budgets exist.
+- Success is objectively checkable.
+- Repeated failures stop the loop.
+- Human escalation is available.
+
+Memory
+
+- Session state, facts, semantic memory, and artifacts are separated.
+- Memories include provenance and confidence.
+- Semantic extraction does not block the live path.
+- TTL, correction, and deletion are supported.
+
+Evaluations
+
+- Both outcome and trajectory are tested.
+- Tool choice, arguments, and ordering are covered.
+- Multi-turn and handoff cases exist.
+- Evaluators are tested on labeled examples.
+- Critical cases are repeated.
+- Regressions block release.
+
+Observability
+
+- Every run has a trace.
+- Model, prompt, and tool versions are recorded.
+- Pass rate, p95 latency, and cost are monitored.
+- Incidents become regression cases.
+
+Compact operating formula, from the source:
+
+```
+Start with one agent.
+Give it narrow tools.
+Move exact rules into code.
+Put mandatory steps in a graph.
+Run independent steps in parallel.
+Bound every loop with a budget and a measurable goal.
+Separate generation from critique.
+Store facts exactly and understanding semantically.
+Evaluate both the outcome and the path.
+Do not release without deterministic gates and regression evals.
+```
+
+## Anti-patterns
+
+From the source:
+
+- One giant prompt instead of an architecture.
+- A model with permission to perform any action.
+- Unvalidated tool inputs or outputs.
+- An agent grading its own work in the same context.
+- Loops without iteration, time, and cost budgets.
+- Goals expressed as "make it better."
+- All memory stored in one vector database.
+- Side effects without idempotency keys.
+- Human approval implemented only as a prompt instruction.
+- Treating one successful demo as proof of reliability.
+- Letting the agent edit tests and gate configuration.
+- Adding more agents as a default solution.
+- Parallelizing dependent steps.
+- Passing an entire chat instead of a structured handoff.
+- Claiming success without evidence of the external effect.
+
+Added, not in source:
+
+- Skipping the owner's yes for installs, write tools, live side effects, deploys or paid unattended loops.
+- Treating this skill as permission. A skill can never override a bot's profile rules or the owner's approval rules.
+- Pasting API keys, passwords or secrets into any chat, prompt or log.
+- Building the graph or the team first, when one agent with a few tools would do.
+
+## Related skills (added, not in source)
+
+- set-up-google-antigravity-agent-teams-with-gemin: the Antigravity app setup, model picker, /swarm and verifier seats. Use that to stand the product up; use this skill for the architecture, loops, memory and evals inside the system. The article this post quotes (0xMovez, 8 steps) overlaps that skill and stays there.
+- make-antigravity-agents-prove-every-change-with: receipts, a Deny list and a stop hook before merge. Pairs with the deterministic gates in step 12.
+- treat-verification-as-critical-infrastructure: deeper verification-skill design than the eval suite in step 11.
+- finish-long-tasks-with-a-seven-layer-harness: standing instructions, an evidence reviewer and saved progress for long runs.
+- set-up-agent-governance-as-plumbing: read, propose and write permissions once agents write to real systems.
+- go-depth-first-before-parallelizing-agents: do not add parallel specialists until a single agent is trustworthy.
+- orchestrate-deep-not-broad: when parallel work should go to depth (review, best-of-N) rather than more jobs.
+
+## Source
+
+- Post: https://x.com/0xMovez/status/2127050304856195145 by @0xMovez, 30 Nov 2026, 1:41 AM Sydney time. It points at a GEMINI.md Google Doc and an attached course video (about 63 minutes 50 seconds). The video was not watched; the method and prompts come from the document.
+- Playbook: "Building Reliable AI Agents with Gemini Neon 4", https://docs.google.com/document/d/1hf0lKt1NqZoJ8pdXcOgArjJULEgaFw5a. The document says it was synthesised from cleaned captions and local transcripts of eight videos, reorganised and paraphrased by topic: Graph Engineering with ADK; Why everyone is talking about graphs in AI (and when to skip them); 4 ways loop engineering fails (and how to fix them); Building a custom evaluation for your agent; 3 ways to design your agentic system; AI Agent Memory Architecture; How Google engineers build AI agents in production; AI agent design patterns. Those video titles are listed without URLs.
+- Quoted article on the same post: "Gemini 4 Neon: Build an AI Agent team with the best Google model in 8 Steps ( Full-course )" by @0xMovez, https://x.com/0xMovez/status/2125577359269019791 and https://x.com/i/article/2125560293870669824, 26 Nov 2026, 12:08 AM Sydney time. It is an Antigravity team setup (Neon plans, Hydrogen executes, a verifier checks). That overlaps set-up-google-antigravity-agent-teams-with-gemin, which is why this skill leaves it out. Its figures (including "99% of people" and SWE-sweep 12.8% vs 39.0%) are the author's claims and were not used here.
+- Author replies in the thread add no further method. One reply shows "The structure of Gemini.md"; the full text is in the Google Doc.
+- Read 30 Nov 2026 (Sydney time) through the public fxtwitter API and a Google Doc text export.
+
+Status: untested
 
 
 ========================================================================
@@ -1163,6 +1944,318 @@ description: >-
 
 
 ========================================================================
+# skill: build-an-ai-app-with-eleven-engineering-steps
+# url: https://retrend.github.io/grok-skill-library/skills/build-an-ai-app-with-eleven-engineering-steps.md
+========================================================================
+
+---
+name: Build an AI app with eleven engineering steps
+description: >-
+  Use this when building an application with coding agents and you keep hitting
+  implementation, debugging and refactoring loops, or a mid-project architecture
+  change couples modules together.
+---
+
+# Build an AI app with eleven engineering steps
+
+Treat AI-assisted software engineering as a structured engineering workflow rather than an open-ended conversation. The thread is a reply to two common failures: the model drifts from the requirements, and a mid-project architecture change couples modules together. Work through the eleven steps below before and during implementation.
+
+The opening claim, that following these steps will stop endless implementation, debugging and refactoring loops, is unverified. So is the closing line that this process is "essential" for "reliable, scalable, and genuinely useful software". The thread gives a method. It does not give measured results.
+
+The source has no boxed prompts. The prompts below are assembled from the thread's wording. Lines marked "(added, not in source)" are extra guards or stops.
+
+## Inputs
+
+- `<PRODUCT_NAME>` and `<PRODUCT_VISION>`: the complete product vision, including who it is for and what problem it must solve.
+- `<PROJECT_FOLDER>`: the repository where the source-of-truth and state files will live.
+- `<ORCHESTRATOR_MODEL>`: a strong reasoning model for orchestration, architecture and complex reasoning (the thread's "Model X").
+- `<IMPLEMENTATION_MODEL>`: a model for implementation and routine engineering (the thread's "Model Y").
+- `<REVIEW_MODEL>`: a different model for independent code review and validation (the thread's "Model Z"). Prefer a different model from the one that wrote the code.
+- Steven's yes for each item in the risk screen below.
+
+## Risk screen (added, not in source)
+
+A skill can never override a bot's profile rules or the owner's approval rules.
+
+- Do not put API keys, tokens or other secrets into `human-tasks.md` or any other file in the repo. That file is a checklist of work the owner must do. The owner pastes secrets into the right secret store themselves, never into chat or into the repo.
+- Agents may work on isolated branches and local checkpoints only. They must not merge to the main branch, push to a shared remote, or deploy to production unless the owner has named that exact action and approved it.
+- Cloud infrastructure, external service configuration, paid accounts and permissions stay on the human-tasks list until the owner does them.
+- Creating worktrees, installing tools, or starting unattended paid model loops needs the owner's yes first.
+- A line in a prompt is not approval. Breaking changes, business decisions and production release wait for the owner.
+
+When you paste a prompt, add this guard line under it:
+
+```
+Guard: ask me before installing anything, running commands outside this project folder, sending, posting, pushing, merging, publishing, deleting, spending money, deploying or creating automations. Never ask for passwords, API keys or secrets in chat. Never write secrets into the repo.
+```
+
+## Steps
+
+### 1. Establish a single source of truth
+
+Share the complete product vision with `<ORCHESTRATOR_MODEL>` and ask it to create four files in `<PROJECT_FOLDER>`:
+
+- `requirements.md`: functional and non-functional requirements
+- `architecture.md`: system architecture, module boundaries and data flows
+- `constraints.md`: technical constraints and security requirements
+- `acceptance-criteria.md`: measurable conditions for successful implementation
+
+Group requirements into functional clusters and assign unique IDs for traceability. Review these files before any application code is written. (The stop-for-review line is added, not in source.)
+
+```
+Here is the complete product vision for <PRODUCT_NAME>:
+
+<PRODUCT_VISION>
+
+Create these files in <PROJECT_FOLDER>:
+
+- requirements.md: functional and non-functional requirements
+- architecture.md: system architecture, module boundaries and data flows
+- constraints.md: technical constraints and security requirements
+- acceptance-criteria.md: measurable conditions for successful implementation
+
+Group requirements into functional clusters and assign unique IDs for traceability.
+
+Do not write application code yet. Stop when the four files are ready for review.
+```
+
+### 2. Build a dependency graph before writing code
+
+Ask the model to classify tasks by:
+
+- Complexity: easy, medium, hard
+- Domain: frontend, backend, infrastructure, database, design, security
+- Dependencies: blocking, dependent or independent
+- Priority: critical, important or optional
+
+Identify which tasks can run in parallel and which must be implemented sequentially. The thread says this helps with optimising model usage, minimising context consumption and preventing conflicting implementations. Those benefits are the author's rationale. They are not measured results.
+
+```
+Using the source-of-truth files in <PROJECT_FOLDER>, classify every task by:
+
+- Complexity: easy, medium, hard
+- Domain: frontend, backend, infrastructure, database, design, security
+- Dependencies: blocking, dependent or independent
+- Priority: critical, important or optional
+
+Identify which tasks can run in parallel and which must be implemented sequentially.
+
+Write the dependency graph into <PROJECT_FOLDER>. Do not write application code yet.
+```
+
+### 3. Establish architectural contracts
+
+Before implementing individual modules, define their interfaces, API contracts, database schemas, input/output structures and ownership boundaries.
+
+If a module changes midway through development, require an impact analysis before implementation:
+
+- Which modules consume it?
+- Which contracts will change?
+- Which migrations and regression tests are required?
+
+Never allow an architectural change to become an isolated code modification.
+
+In a follow-up in the same thread, the author added that you do not need to eliminate coupling entirely. Make it explicit, controlled and verifiable, through well-defined module boundaries, versioned interface contracts, explicit dependency graphs and independent contract testing. Whenever an agent proposes an architectural change, it must perform an impact analysis across all dependent modules before implementation. Breaking changes require explicit approval and coordinated updates.
+
+```
+Before implementing individual modules, define their interfaces, API contracts, database schemas, input/output structures and ownership boundaries in <PROJECT_FOLDER>.
+
+Coupling should be explicit, controlled and verifiable, through well-defined module boundaries, versioned interface contracts, explicit dependency graphs and independent contract testing. You do not need to eliminate coupling entirely.
+
+Do not write implementation code until these contracts are in the repo and I have reviewed them.
+```
+
+Use this before any mid-project architecture change:
+
+```
+Before implementing this architectural change, perform an impact analysis across all dependent modules:
+
+- Which modules consume it?
+- Which contracts will change?
+- Which migrations and regression tests are required?
+
+Do not treat this as an isolated code modification. Breaking changes require explicit approval and coordinated updates. Stop and wait for my approval before editing implementation code.
+```
+
+### 4. Assign models strategically
+
+You do not need the most expensive model for every task. Select models based on task complexity, reliability, context requirements and cost:
+
+- `<ORCHESTRATOR_MODEL>`: orchestration, architecture and complex reasoning
+- `<IMPLEMENTATION_MODEL>`: implementation and routine engineering
+- `<REVIEW_MODEL>`: independent code review and validation
+
+Give parallel agents isolated workspaces or Git worktrees so their edits do not collide. Do not start a swarm of paid agents, or create worktrees, until the owner has agreed the split and the cost. (The approval line is added, not in source.)
+
+### 5. Control scope creep
+
+Every time you have a new idea, share it with the orchestrator, but do not implement it immediately. Keep a `future-requirements.md` file. New features should go through prioritisation, dependency analysis and impact assessment before they enter the active implementation plan. The thread's warning: do not destabilise a working system because you had a new idea five minutes ago.
+
+```
+A new idea has come up:
+
+<NEW_IDEA>
+
+Add it to future-requirements.md. Do not implement it.
+
+Run prioritisation, dependency analysis and impact assessment against the source-of-truth files and the current dependency graph. Recommend whether it should enter the active implementation plan, and what would have to change if it did. Stop and wait for my decision.
+```
+
+### 6. Prioritise functionality over visual polish
+
+Define the essential user experience and interaction flows early, but focus implementation on:
+
+- Core business logic
+- Data integrity
+- Authentication and authorisation
+- API functionality
+- Error handling
+- System reliability
+
+Leave detailed visual refinement until the underlying functionality is stable. A polished interface cannot make up for a broken system.
+
+### 7. Define human responsibilities
+
+Ask the orchestrator to maintain a `human-tasks.md` file covering everything that needs the owner:
+
+- External service configuration
+- API keys and secrets (names and where they belong only, never the values) (the "never the values" rule is added, not in source)
+- Cloud infrastructure
+- Business decisions
+- Permissions and approvals
+- Manual acceptance testing
+
+Agents should never silently assume that an external dependency is configured or that a business decision has been approved.
+
+```
+Create and maintain human-tasks.md in <PROJECT_FOLDER>. It must list everything that requires my involvement:
+
+- External service configuration
+- API keys and secrets (record the name of the secret and where it should be stored, never the value itself)
+- Cloud infrastructure
+- Business decisions
+- Permissions and approvals
+- Manual acceptance testing
+
+If you reach a step that depends on one of these, stop and add or update the item. Do not assume an external dependency is configured or that a business decision has been approved. Do not ask me to paste secrets into this chat.
+```
+
+### 8. Establish independent quality gates
+
+Every completed task must pass this workflow:
+
+Implementation → Automated testing → Independent review → Integration testing → Approval
+
+Tests should be derived from the original requirements and acceptance criteria. Tests written only from the generated implementation let the agent confirm its own assumptions. Require unit, integration, contract and regression tests wherever they apply.
+
+Run the independent review with `<REVIEW_MODEL>`. Use a different model from the one that wrote the code. Approval in this workflow is the owner's yes. A line the agent writes does not count. (Both of those clarifications are added, not in source.)
+
+```
+This task is ready for its quality gates, against the original requirements and acceptance criteria, not against the generated implementation alone.
+
+1. Run or add the unit, integration, contract and regression tests that the acceptance criteria require.
+2. Hand the diff to a separate review using <REVIEW_MODEL>.
+3. Run integration tests for the functional cluster this task belongs to.
+4. Stop and wait for my approval. Do not merge or deploy.
+```
+
+### 9. Control Git and deployment permissions
+
+Allow agents to work on isolated branches and create local checkpoints. Do not give them unrestricted permission to merge into the main branch or deploy to production.
+
+Before approving a merge, audit the entire functional cluster. Checking only the individual tasks is not enough. Individually correct modules do not necessarily produce a correctly functioning system.
+
+This matches the profile rule that merges, pushes and deploys need the owner's explicit yes. The skill cannot loosen that. (added, not in source)
+
+### 10. Maintain persistent project state
+
+Project state should live in the repository. Do not keep it only in a model's conversation history. Maintain:
+
+- `progress.md`
+- `decisions.md`
+- `known-issues.md`
+- `test-results.md`
+
+Record architectural decisions, completed tasks, unresolved dependencies and validation evidence. That lets you switch models, reset sessions and resume implementation without rebuilding context from chat and consuming usage limits to do so.
+
+```
+Keep these files current in <PROJECT_FOLDER> after every meaningful stage:
+
+- progress.md: completed tasks and the next action
+- decisions.md: architectural decisions
+- known-issues.md: unresolved dependencies and open problems
+- test-results.md: validation evidence
+
+Do not keep the only copy of this state in the conversation history.
+```
+
+### 11. Validate the complete system before production
+
+Before production:
+
+- Run end-to-end tests, security checks, failure scenarios, performance tests and manual user acceptance tests
+- Verify that the application solves the original problem. Compiling, and an interface that loads, are not enough
+
+Production release still needs the owner's yes. (added, not in source)
+
+```
+Validate the complete system against the original problem in the source-of-truth files. Compiling, and an interface that loads, are not enough.
+
+Run end-to-end tests, security checks, failure scenarios, performance tests and list the manual user acceptance tests I still need to do.
+
+Record the evidence in test-results.md. Do not deploy.
+```
+
+## Success check
+
+- `requirements.md`, `architecture.md`, `constraints.md` and `acceptance-criteria.md` exist, with requirements grouped into functional clusters and unique IDs.
+- A dependency graph was written before implementation started.
+- Module contracts (interfaces, APIs, schemas, inputs and outputs, ownership) were defined before module work began.
+- Any mid-project architecture change has a written impact analysis and the owner's yes before implementation.
+- New ideas sit in `future-requirements.md` until they have been through prioritisation, dependency analysis and impact assessment.
+- Implementation focused on logic, data, auth, APIs, errors and reliability before visual polish.
+- `human-tasks.md` lists owner-only work and contains no secret values. The agent stopped when it hit one of those items.
+- Each completed task went through implementation, automated tests derived from the acceptance criteria, an independent review, integration tests, and the owner's approval.
+- Agents worked on isolated branches. Main-branch merges and production deploys were done only with the owner's yes, after a cluster-level audit.
+- `progress.md`, `decisions.md`, `known-issues.md` and `test-results.md` are in the repo, and a new session can resume from them.
+- End-to-end, security, failure, performance and manual acceptance checks were run, and the verdict is about the original problem. Compilation alone is not enough.
+
+## Anti-patterns
+
+- Treating the build as an open-ended chat with no source-of-truth files.
+- Writing application code before the contracts and the dependency graph exist.
+- Implementing a mid-project architecture change as an isolated edit, with no impact analysis.
+- Putting new ideas straight into the active plan and destabilising a working system.
+- Writing tests only from the generated implementation, so the agent confirms its own assumptions.
+- Letting the agent assume an external service is configured, or that a business decision is approved.
+- Storing API keys or other secrets in `human-tasks.md`, in chat, or anywhere else in the repo.
+- Giving agents permission to merge to main or deploy to production.
+- Approving a merge from a single passing task without auditing the functional cluster.
+- Keeping project state only in a conversation, so a new session has to rebuild context from scratch.
+- Shipping because the code compiles and the interface loads, without checking that the original problem is solved.
+- A skill can never override a bot's profile rules. If a step here conflicts with one, the profile wins.
+
+## Related
+
+- `finish-long-tasks-with-a-seven-layer-harness`: standing instructions, an evidence reviewer and a `progress.md` so a long run can resume. Use it for session continuation; use this skill for the product-level source of truth, contracts and quality gates.
+- `make-antigravity-agents-prove-every-change-with`: receipts, a Deny list and a stop hook before merge. Pairs with steps 8 and 9.
+- `apply-a-gemini-neon-agent-architecture-playbook`: how to design the agent system itself (graphs, bounded loops, memory types, evals). This skill is the application-engineering workflow around those agents.
+- `set-up-google-antigravity-agent-teams-with-gemin`: Antigravity model picker, Orchestrator and verifier seats. Useful when you map step 4 onto Antigravity.
+- `apply-ousterhout-principles-when-prompting-codin`: steering a coding agent toward deep modules and clear interfaces. Pairs with the contracts in step 3.
+- `treat-verification-as-critical-infrastructure`: deeper verification-skill design than the quality gates in steps 8 and 11.
+- `go-depth-first-before-parallelizing-agents`: do not add parallel agents until a single one is trustworthy. Read it before the worktrees in step 4.
+- `orchestrate-deep-not-broad`: when parallel work should go to review or best-of-N rather than more features at once.
+- `set-up-agent-governance-as-plumbing`: read, propose and write permissions once agents write to real systems. Relevant to steps 7 and 9.
+
+## Source
+
+- Thread: https://x.com/SKatalystAI/status/2127356978057855421 by @SKatalystAI (Sinda | SKatalyst AI), 30 Nov 2026, 10:00 PM Sydney time. The eleven steps are replies to that post, from 10:01 PM to 10:11 PM Sydney time. The coupling note is the author's reply at 10:22 PM Sydney time (https://x.com/SKatalystAI/status/2127362648920543408).
+- No linked repo, document or video. The method is the thread itself.
+
+Status: untested
+
+
+========================================================================
 # skill: build-an-ai-hook-bank-from-saved-tiktoks
 # url: https://retrend.github.io/grok-skill-library/skills/build-an-ai-hook-bank-from-saved-tiktoks.md
 ========================================================================
@@ -1508,6 +2601,428 @@ Inputs: Roblox Studio, Claude, about 1 hour a day, and $50–100 ad budget per g
 - Author: ash (@ashdev__)
 - Posted: 16 November 2026 (Sydney time)
 - The final post links to the author's paid course. Nothing from the course is included here.
+
+
+========================================================================
+# skill: build-long-form-faceless-youtube-channels
+# url: https://retrend.github.io/grok-skill-library/skills/build-long-form-faceless-youtube-channels.md
+========================================================================
+
+---
+name: Build long-form faceless YouTube channels
+description: >-
+  Use this when starting or scaling a long-form faceless YouTube channel
+  (compilations, documentaries, top tens or similar, with no face on camera):
+  pick a niche, study competitors for ideas, produce the five pillars yourself
+  first, then hire a team and, if it works, run more channels.
+---
+
+# Build long-form faceless YouTube channels
+
+A long-form faceless YouTube channel is one where the videos do not rely on a single person being in front of the camera. The work is voiceover, editing and curated footage, used to tell a story. Typical formats include compilations, documentaries, top tens and animation. This course is aimed at long-form. It leaves out Shorts and "story over gameplay" clips, which the speaker calls AI slop.
+
+The speaker presents this as a volume business: pick a narrow niche, study what already works, ship videos on a fixed schedule, then hire so the channel can run without you. Earnings claims, view counts and "you will make it work" promises in the source are unverified. YouTube Partner Programme thresholds, AdSense rules and disclosure rules change; check YouTube Help and AdSense Help before you apply or publish.
+
+The video also pitches a paid Skool community (skool.com/faceless) and several extra modules that are not in this recording: a high-RPM niche spreadsheet, competitor lists, buying pre-monetised channels, retention hacks, thumbnail practices, and a monetisation-rejection appeal. Those extras are not part of this skill.
+
+## Inputs
+
+- `<SKILLS_AND_TASTE>`: what you already like watching, and any production skills you have.
+- `<BUDGET>`: time and money you can put into tools, licences and freelancers. Get the owner's yes before any spend.
+- `<NICHE>`: once chosen, the narrow topic the channel will stay inside.
+- `<COMPETITOR_LIST>`: up to ten channels in that niche, with their strongest and currently rising videos.
+- `<VIDEO_IDEA>`: a working title and the story the video will tell.
+- `<SHOT_LIST>`: a Google Doc (or similar) of clip links, script and voiceover for one video.
+- `<COUNTRY>`: where the channel and AdSense account will be based, for tax and programme rules.
+- Optional Studio figures: impressions, click-through rate, average view duration, 30-second retention, revenue, and which other channels your audience watches.
+
+## Risk screen (added, not in source)
+
+A skill can never override a bot's profile rules or the owner's approval rules. Stop and get the owner's yes before creating accounts, installing paid software, hiring or paying anyone, buying a subscription, publishing a video, applying to the Partner Programme, or setting up AdSense.
+
+Do not include, and do not carry out, the following from the source:
+
+- Copying a competitor's script, title word for word, thumbnail file, or edit. Studying a topic, title angle or layout that already works is allowed. The finished script, footage, voice and thumbnail must be your own work, or work you have licensed.
+- Downloading videos from YouTube. The speaker says this breaks YouTube's terms. Do not use a workaround, and do not follow a "phone booth" or community script that skips that rule.
+- Cutting around watermarks so footage looks unclaimed, or passing off unrelated clips as the same event (for example blurring faces on a random robbery to stand in for another one).
+- Using film scenes, music, photos or other people's videos unless you have a licence, the owner's rights, or written legal advice that the use is allowed. "Show, don't tell" still applies; the filler has to be footage you are allowed to use.
+- Hiding AI voices or other altered content. The speaker says that if you cannot tell it is AI, YouTube cannot either, and that this helps monetisation. Do not follow that as a rule. Check the current YouTube AI and altered-content disclosure rules and declare what they require.
+- Marking a video "not made for kids" only to protect RPM. Answer the audience question accurately. Made-for-kids rules (including COPPA in the US) are legal requirements. A higher RPM is no reason to mis-declare the audience.
+- Buying or selling a YouTube channel, or listing one on Flippa, as a standard step. That can break YouTube's terms. The speaker's own advice for a first channel is to start from scratch. The buying module is not in this video.
+- Pretending, when you hire, that you already run many channels or are already a multi-millionaire.
+- Hiring rules based on nationality or on whether someone writes "sir". Judge writers on the quality of the English and the work, without using stereotypes.
+
+Fair use, and YouTube's test for a newly edited work with new commentary, are legal questions. The speaker says the law is "slightly iffy" and that adding a new script, voice, structure and edit is enough. That is unverified. This skill does not give legal advice. If the footage is not yours, get advice before you publish.
+
+When a prompt could loosen these rules, paste this guard line under it:
+
+```
+Guard: ask me before creating accounts, installing paid software, hiring or paying anyone, buying a subscription, publishing, applying for monetisation, or setting up AdSense. Only use footage, music, images and scripts I have the right to use. Do not copy a competitor's script, thumbnail file or video. Follow current YouTube disclosure rules for AI or altered content. Never ask for passwords, API keys or secrets in chat.
+```
+
+## Steps
+
+### 1. Choose the route, then learn the five pillars
+
+For most people the speaker recommends doing the work yourself first (the solopreneur route): keep costs low, learn every task, then hand work off once the channel earns. If you already have at least $5,000 set aside, he says you can hire from the start, but the learning curve is longer. Either way, watch both halves of the production module. His suggested trigger for handing off clip research is about $5,000 a month; treat that figure as his opinion only.
+
+Every faceless video rests on five pillars. If one is weak, the rest suffer:
+
+1. Content: the clips and footage the story is built from.
+2. Script: the story that holds the clips together.
+3. Voiceover: how the story is delivered (pace, tone, personality).
+4. Editing: the finished cut.
+5. Thumbnail: the packaging. If people do not click, they will not watch, however good the video is.
+
+### 2. Pick a niche with a three-circle overlap
+
+Stay narrow. Mixed topics make it harder for YouTube to find the right audience. Draw a Venn diagram (or download one if you have it) with three circles:
+
+- What pays well (higher RPM niches).
+- What you like to watch.
+- What already pulls views (clear demand).
+
+The overlap is your niche. Fill each circle with as many options as you want, then keep only the topics that sit in all three. The speaker's worked example landed on compilations or animation. Enjoying the niche matters, because you will be watching and remaking this kind of video for a long time.
+
+His high-RPM spreadsheet lives in the paid community and is not in this video. Build your own list from public RPM or advertiser-category research, and mark any figure you cannot verify.
+
+Prompt for a first shortlist (added, not in source):
+
+```
+I want a narrow long-form faceless YouTube niche. What I like watching: <SKILLS_AND_TASTE>. Budget and time: <BUDGET>. Suggest five niches. For each, say who the viewer is, whether demand looks real, what might pay well and why, three video ideas I could make without copying anyone's script or footage, and two YouTube searches I should run to check demand. Rank them by the overlap of pay, demand and genuine interest. Flag any figure I must verify. Do not recommend buying a channel or copying a competitor's work.
+
+Guard: ask me before creating accounts, installing paid software, hiring or paying anyone, buying a subscription, publishing, applying for monetisation, or setting up AdSense. Only use footage, music, images and scripts I have the right to use. Do not copy a competitor's script, thumbnail file or video. Follow current YouTube disclosure rules for AI or altered content. Never ask for passwords, API keys or secrets in chat.
+```
+
+### 3. List competitors and take ideas from what is already working
+
+The speaker's mantra is below. You do not have to invent a new format. Find videos that already work and make a better viewing experience (tighter pacing, less fluff, more of the interesting clips, a clearer hook). Do not copy the script or reuse their edit.
+
+```
+There is always room for the best.
+```
+
+After you have a niche:
+
+1. List your ten biggest competitors and subscribe to them.
+2. Sort each channel by most popular, and use VidIQ's "View Trending Videos" (or Studio and public view-velocity figures if you do not use VidIQ) to see which of their videos are still gaining views, including older ones that are still moving. Those are hot or evergreen topics.
+3. From the top five competitors, pick your first five video ideas from those rising or evergreen videos.
+4. Reword each title so it keeps the same curiosity but uses different wording. His examples:
+
+```
+The Rock is everything wrong with Hollywood
+→ Why The Rock is Hollywood's cancer
+
+The incredibly satisfying downfall of Vice
+→ The rise and dramatic fall of Vice
+
+The moment Joe Rogan finds out his guest is compromised
+→ When Joe Rogan notices his guests are deranged
+```
+
+Prompt to reword titles (added, not in source):
+
+```
+Here are trending or evergreen titles from competitors in <NICHE>:
+<COMPETITOR_LIST>
+
+For each one, write three alternative titles that keep the same curiosity and topic but use different wording. Do not copy a title verbatim. For each alternative, one line on what the video would need to deliver in the first 30 seconds so the click is honest.
+```
+
+Later you can find your own lane. At the start, this is how you get the first five ideas.
+
+### 4. Open a new channel and keep the login email private
+
+For a first channel, start from scratch. The speaker says YouTube now sometimes surfaces brand-new videos, so a good title, thumbnail and video can get a chance with zero subscribers. He mentions buying a pre-monetised channel only as a later option, in a module this recording omits. Do not buy or sell a channel unless the owner has taken advice on YouTube's terms and has said yes. (added, not in source)
+
+Set up two email addresses:
+
+- A private login email for the Google / YouTube account. Do not use the channel name as the username, and never put this address on the channel.
+- A public address on the About page, for brands and viewers.
+
+The reason is phishing: scammers scrape the About email and pretend to be YouTube ("your video is demonetised"). If a "YouTube" message arrives on the public address, treat it as a scam. Official YouTube mail should arrive on the private login email. Still check the real sender and never enter a password from a link in email. (the last sentence added, not in source)
+
+Do not spend weeks on the name. Tips from the source:
+
+- Alliteration helps memory (his examples: Sam Sulek, Peppa Pig).
+- A single word can work.
+- If you want a media-company name, keep it simple and professional; avoid bait names such as "compilation fix".
+- A clean handle: no extra digits or _ characters.
+- ChatGPT can suggest names. He used an abstract made-up word as a demo.
+
+Prompt for names (added, not in source):
+
+```
+My niche is <NICHE>. Suggest ten YouTube channel names: a mix of alliteration, one-word names and simple professional names. Avoid bait phrases such as "compilation" plus a generic noun. For each, give a matching handle with no extra numbers or underscores, and a one-line About blurb. Flag any name that is already an obvious existing brand.
+```
+
+Branding, kept simple:
+
+- Logo: a square 1080 by 1080 image. He uses Pixlr (free), Canva or Photoshop, often black type on white or the reverse, and is wary of an obvious AI look. Upload it in YouTube customisation.
+- Banner: search for a current YouTube banner template so you can see the safe area for desktop, tablet and mobile. His canvas size was 2048 by 1152. Keep important type inside the safe area.
+- About: he often writes little more than a subscribe line. You can write a clearer one-line promise if you want. (added, not in source)
+
+Right after you create the channel, go to customisation, then settings, channel, feature eligibility, and verify a phone number and ID or video verification so you can upload videos longer than 15 minutes. That also helps YouTube treat the account as a real person.
+
+### 5. Build a shot list from original sources you are allowed to use
+
+Until the channel is earning, do the research yourself. Nobody will care as much as you do. A manager can take this over later.
+
+Open a Google Doc titled with your working title. For each clip, record a label, a source link, and what it will illustrate.
+
+The speaker teaches a "practice mode": reverse-image-search every clip in a competitor's video (screenshot into images.google.com, plus keywords and any date or place said in the voiceover), find the original, and collect a full list. Use that only as research into where this kind of footage lives (YouTube, TikTok, X, news sites, Facebook, Reddit). Then source your own list with keywords, an AI research mode, articles, subreddits and posts. Prefer the original, unedited, unwatenmarked file, obtained by a route you are allowed to use.
+
+Do not download the competitor's YouTube file, do not cut around watermarks, and do not publish a remake that is meant to look like their video with YouTube "never knowing". Once you know the topic, search from scratch and keep only footage you have rights to. Avoid extreme violence, death and shocking material if you want to stay eligible for ads; there is no hard rule, and videos can still be limited, so err on the side of less shocking.
+
+Aim for longer videos when the story supports it. The speaker says longer videos often earn a higher RPM, suit TV and meal-time viewing, and play to YouTube's push against Netflix. Treat the RPM link as unverified. Length should still serve the story. Padding to chase RPM is a poor trade. (the last clause added, not in source)
+
+Link every clip in the doc at the start, including filler, so the edit is already spoon-fed.
+
+### 6. Write an original script with a hook that matches the click
+
+Do not reword a competitor's script as your first draft. Write your own, using the shot list. You can watch competing videos as a viewer and note what you would improve: more or less information, more or less humour, a more serious tone, or a shorter script with more time on the clips. That is your edge. (this paragraph tightens the source; the "do not reword their script" rule is added)
+
+The intro is the most important part of the script, because many homepage videos autoplay. The first seconds decide whether someone stays. Thumbnails still matter a lot on suggested videos.
+
+A strong intro, from his "Idiots in Boats" example (he says 83% still watching at 30 seconds, against a usual 70%; those figures are unverified):
+
+- Validate the click immediately. The first frames should match the title and thumbnail promise (in that example: water, boats and bad decisions). If the thumbnail shows a specific moment, the opening should show that moment, or a clearly similar one. Do not invent a thumbnail moment the video never pays off. (the last sentence added, not in source)
+- Keep it short and punchy.
+- Leave an open loop: "What could possibly go wrong?", "What happens when…?", "How is this possible?"
+
+In the body, keep opening and closing loops: something is about to happen, it happens, the next thing is set up. That takes practice.
+
+Put the finished voiceover script in the same doc as the clip links, labelled VO, so the edit can follow it line by line.
+
+Prompt for an intro and outline (added, not in source):
+
+```
+Write an original long-form faceless script outline for this idea:
+Title: <VIDEO_IDEA>
+Niche: <NICHE>
+Shot list I am allowed to use: <SHOT_LIST>
+
+Give me: (1) a short, punchy intro that validates the title in the first seconds and leaves one open loop; (2) a body that opens and closes loops as the clips change; (3) VO lines labelled VO, with the matching clip from the shot list beside each block. Do not copy another channel's script. Mark any factual claim I must verify with <CHECK>.
+```
+
+Do not publish a line still marked `<CHECK>`. (added, not in source)
+
+### 7. Record the voiceover
+
+Three options, in the order he gives:
+
+1. An AI voice, if it does not sound flat or robotic. His named tools are ElevenLabs and Artlist. Search "best AI voiceovers" if you want other options. Follow current YouTube disclosure rules; do not try to hide that a voice is AI. (the disclosure line is added)
+2. A hired voice actor. He prefers Fiverr, and usually an American accent as the most widely understood, though he also says a strong tone and personality can carry a different accent. Always message for a custom rate. He would not spend more than $150 per script, and calls about $50 per video a typical sweet spot, depending on length. Later he gives a band of $5 to $15 per 100 words, or $50 to $150 for a 10-minute video. Those figures are his opinions from the recording and may be out of date.
+3. Record it yourself. He started with wired earbuds wrapped in a thick wool cloth. Personality matters more than a "radio" voice.
+
+Fiverr outreach, from the source, with slots in place of his example numbers:
+
+```
+Hi, I love your voice. I've just recently started up this YouTube channel and think you'd be the perfect fit to voice it. However, now my budgets are tight at the beginning since we aren't making any money. Would you be willing to record for <VOICE_RATE> a script?
+```
+
+### 8. Edit: show, don't tell
+
+He recommends learning Adobe Premiere Pro from the start, even if CapCut is easier, because you will otherwise have to relearn a serious editor later, and hired editors are more likely to share Premiere projects. Learn from YouTube tutorials; the first edits will be slow.
+
+The basic assembly:
+
+1. Lay the voiceover on the timeline first.
+2. Place the allowed clips on top of the lines they illustrate.
+3. Add transitions and music last.
+
+Mantra: show, don't tell. Illustrate every important thing the voiceover says. If the line is "7-Eleven", show a 7-Eleven you are allowed to use. Mr Beast-style graphics (a yes/no tick at the moment of a decision) are the same idea.
+
+Transitions should feel like the video is moving forward: left to right, or top to bottom (like a Shorts swipe). Avoid right-to-left unless you are deliberately rewinding. Zooms, light leaks and pans are fine when they follow that rule.
+
+Music is a common way to get a copyright claim. Use only music you are licensed for:
+
+- Free options: search for copyright-free tracks (he mentions NCS; if the description asks for a credit link, add it) or YouTube Studio's audio library, sorted by mood, genre and duration.
+- Paid options, with the owner's yes: Epidemic Sound or Artlist.
+
+He mentions a separate "Retention Hacks" module, which this recording omits.
+
+### 9. Make an original thumbnail, then test it
+
+Size: 1280 by 720, with no black bars around the edge. Conflict in the frame helps. A useful habit: desaturate the background and keep the subject more saturated.
+
+Study high-performing thumbnails in your niche and ask how you could improve the idea (clearer subject, left-to-right reading order, more saturation on the focus). Save examples in a private reference folder. Do not download a competitor's thumbnail, flip it, recolour it and upload that file, and do not ask an image model to recreate their thumbnail. Build a new image from your own or licensed stills, or from a described scene that you have the right to show. (the "do not recreate their file" rule is added)
+
+Tools he names for research: Viewstats Pro (the transcript says "Viewstance Pro") thumbnail search by keyword, plus Google's Nano Banana, ChatGPT and Freepik (the transcript says "free pick") for making a new image. He also used a flipped, more saturated original in an early example; do not repeat that with someone else's file.
+
+Prompt to describe an original thumbnail (added, not in source):
+
+```
+My video title is <VIDEO_IDEA>. The viewer wants <RESULT> and I can honestly show <PROOF> in the first seconds. Describe five original 1280 by 720 thumbnail layouts with distinct angles. For each: the main subject, the conflict or tension in the frame, whether the background should be quieter than the subject, and up to four words of type if any. Do not copy or recreate a competitor's thumbnail. Only use elements I can shoot, licence or generate as new.
+```
+
+Once YouTube lets you, upload up to three thumbnails and use test and compare. The test uses watch time, so a clickbait frame that fails to match the video should lose.
+
+### 10. Upload on a fixed schedule, then leave the video alone
+
+Before the first long video, complete the feature-eligibility verification in step 4.
+
+Upload path: Create, upload videos, choose the final file only after you have watched it. Then:
+
+1. Paste the title, and paste the same title as the first line of the description (a habit of his; YouTube does not require it).
+2. Write a short, accurate description. If you add search phrases, write them as sentences rather than a 2017-style keyword dump. His example direction: "This video features incredible moments of 200 IQ suspects completely outsmarting the detectives detaining them," then a subscribe line, then natural phrases such as true crime or interrogation if they are honestly in the video. Most views will come from recommendations rather than search.
+3. Add the 1280 by 720 thumbnail, and test and compare if you have alternates.
+4. Answer "made for kids" accurately. Do not default to "no" only to protect RPM. (tightened, see Risk screen)
+5. Age restriction: only if the content requires it.
+6. Tags are optional; YouTube itself says they play a minimal role.
+7. Category: he always uses Entertainment (new channels sometimes default to People and blogs).
+8. Comments and ratings on, moderation basic, and show the like count.
+9. As soon as you have more than one video, add an end screen of about 5 to 10 seconds: one recommended video and one subscribe button. He says end screens have driven a large number of views on his bigger channels; that figure is unverified.
+10. Save as unlisted first. On the Content page, check there are no unexpected restrictions. Then set it to public and publish.
+
+On a monetised channel the steps are the same, plus a Monetisation panel. Turn it on. Let YouTube place ad breaks automatically. Complete the ad suitability questions honestly (language, adult themes and so on). He says accurate ratings build trust and get the mid-roll check done faster; green means standard ads, yellow means limited ads. Stay unlisted until the checks are green, then make the video public.
+
+Cadence: at least one video a week at the start, on a fixed day (he uses Sunday), even if a video gets 10 views. Later, at least two a week (he uses Wednesday and Sunday). Upload time does not matter much; he superstitiously uses 9:43 p.m. because an early hit went out then, and he says the clock time does not drive results.
+
+This is a volume game. Do not get attached to one upload, and do not sit in analytics or swap thumbnails all day at the start. Improve one thing on every upload (grade, edit, thumbnail, script or title) and go on to the next video. When a topic takes off, make sequels and spin-offs of that topic; he says people want more of what they already liked, and that he has reused the same title on three videos. Only reuse a title if it still honestly describes the new video. (the last sentence added)
+
+### 11. Read a few analytics seriously, once you have enough data
+
+Do not hide in reports while the channel is new; the numbers will jump around until YouTube has data. The useful basics:
+
+- Views, watch time, subscribers and revenue, usually for the last 28 days, with other ranges available.
+- Impressions: how often the video is shown.
+- Click-through rate: the share of those impressions that become a click. He calls above 7% to 8% good, and above 10% hard to hold as impressions rise. Click-through rate is often highest in the first 24 hours, when more of the audience already follows you.
+- Average view duration: he wants you above 45% of the video. He also says that if you can hold 45%, a widely seen video is almost a certainty. That claim is unverified.
+- Viewers still watching at 30 seconds: a check on the intro.
+- Audience: countries, new versus regular viewers, and other channels they watch. Those other channels are a source of new ideas that already fit your viewers. Check their popular and trending videos, then write your own take; do not copy their scripts. (the last clause added)
+- Revenue: RPM is what you earn per 1,000 views; CPM is what advertisers pay per 1,000 views.
+
+Audience satisfaction (shares, rewatches, likes at certain points) is mostly inferred by YouTube. You control how many videos you make and how good they are.
+
+### 12. Decide whether to push or pivot
+
+Before you think about leaving the niche, he wants at least 50 videos, or two videos a week for six months. If you then have not had a single video reach 100,000 views, something is off. Distinguish as follows:
+
+- Look at channels your audience also watches. If they are in your niche, the audience targeting is probably fine.
+- Look at whether competitors in the same niche are still getting views. If they are, your videos are the likely problem. If they are not, the niche may have faded.
+
+If you pivot, redo the Venn diagram and change the content. You do not have to open a new channel; you can rebrand if impressions are already low. He says he has started more than 15 channels and, at the time of recording, owned five. Failure is common. None of those counts is independently verified.
+
+### 13. Hire a team only after you know the work (optional)
+
+Hire with the owner's yes, a clear rate, and an invoice for every payment. Pay however you and the freelancer agree (he mentions PayPal, Wise, Payoneer or a bank transfer). If they have never invoiced, send them a simple invoice generator and your details, then file the invoice for your accountant.
+
+Offer a rate and a path to a higher rate, and raise the rate when they improve. From the source:
+
+```
+We'll start at <RATE> per task and then bump it up as you become more proficient with our style.
+```
+
+Outreach, from the source, with slots:
+
+```
+Hey man, I love your work and I think you'd be a perfect fit for the type of content I'm looking to create. My budget is <RATE> per <TASK> to start. But as we grow together, that figure will most definitely increase up to <HIGHER_RATE>. I'm looking to create a <TASK> for a video similar to this one. <REFERENCE_LINK>. Here's what a <TASK> could look like. <SAMPLE>. What do you think?
+```
+
+You can also use a Google Form as an application. He said he would link a template. This recording omits the link, so write your own requirements. (added, not in source)
+
+His rate bands and places to look (opinions from the recording, which may be out of date):
+
+- Scriptwriter first, about $0.05 to $0.20 per word. Friends who already share your tone, then Upwork (filter for strong English and past work), then Fiverr (faster, more uneven; you can look for comedy or fiction writers as well as YouTube scriptwriters), then a YouTube-specific Discord he calls Creative Paradise, then YT Jobs (stronger applicants tend to go to bigger channels).
+- Voice actors: Fiverr first, then AI (ElevenLabs or Artlist), then X for more unusual voices.
+- Editors: $10 to $30 per finished minute (so $100 to $300 for a 10-minute video; he now pays more for heavier edits). He prefers Creative Paradise, then X (look at who follows known editors), then YT Jobs. He would not start with Fiverr or Upwork for editors.
+- Thumbnail designers: $50 to $100 per thumbnail is his preferred band; cheaper work exists, but he would rather pay more and keep one person.
+
+Hire individual freelancers. Skip agencies. His reason: an agency often swaps the person who does the work, so notes never compound. Look for clear communication, a strong work rate, and a fast rate of learning: a note given once should not need to be given again. Skill at the start matters less than that.
+
+Set the team up in a Discord so people can see they are part of one channel, rather than working only through a private chat with you. YouTube tutorials are enough to build a simple server.
+
+Production chain, once hired:
+
+1. You still source the clips (until a manager exists).
+2. Send the shot list and a brief to the writer. He says three to four days is ideal, and more than a week is too slow. Do not send a competitor's video with instructions to reproduce the script. (the last sentence added)
+3. Send the approved script to the voice actor; he wants a 24-hour turnaround when possible.
+4. Put links, script, voiceover and a short outline of each moment into one Google Doc for the editor. Leave some creative room, and repeat "show, don't tell".
+5. Editors should take a week at most; spell out the Friday-for-Sunday-upload kind of deadline in writing.
+6. Review in Frame.io with timestamped notes, then take a revision.
+7. The thumbnail can start as soon as the idea exists, with a brief and original references. Do not send a pack of competitor thumbnail files to copy.
+
+If you need to end a contract, be brief and civil. From the source:
+
+```
+Thank you very much. I do not think this is a great fit for what we're doing at the moment. I wish you the best of luck.
+```
+
+He would also end the relationship if someone is clearly trying to take the business, or if excuses and missed deadlines keep stacking up. Follow local employment and contractor law. This skill does not give legal advice. (added, not in source)
+
+### 14. Add a manager before you start more channels
+
+A manager is the last hire on the first channel, once you already have a way of sourcing, briefing and hitting dates. Either promote someone who already knows the work (on his first channel, Binge Central, he promoted an editor who had cut almost every video) or hire a new manager (Creative Paradise, Upwork or YT Jobs) and train them on a written list of every task you currently do.
+
+Start them on team communication, give feedback, then teach clip research. Affirm what they do well rather than only correcting mistakes. He says this usually takes about two months before the person is fluent. Do not assume you can then leave for a year; keep enough review that quality and rights issues cannot drift. (the last sentence added)
+
+For the next channel, hire the manager first and have them build the team. You can pick a niche you care less about personally, because you will not be cutting every video. Repeating the whole process is how he describes a portfolio of channels. Selling a channel, or buying a pre-monetised one to skip the Partner Programme wait, is not a step in this skill (see Risk screen).
+
+### 15. Apply for ads only when you meet the current rules, then handle money properly
+
+He treats watch-page ads as the goal, and calls shop, fan funding and memberships a sideshow. The thresholds he states are 1,000 subscribers plus 4,000 hours of long-form watch time, or 10 million Shorts views. Confirm the current YouTube Partner Programme numbers in YouTube Help before you apply.
+
+Before you apply, he wants a checklist that the content is "bulletproof" and would meet a fair-use or new-work test. Treat that as a rights review you do yourself or with a lawyer. Then: YouTube Studio, Monetisation, apply, review the terms, set up AdSense, submit, and wait. He says that can take two days to a month, often about a week. The rejection-appeal module is not in this video.
+
+AdSense points he mentions, all of which you should confirm in AdSense Help:
+
+- The first payout needs a PIN posted to your address, often in two to four weeks. Enter it in AdSense when it arrives.
+- He says you are paid once a month after the channel reaches $100 in AdSense revenue, usually around the 21st for the previous month, sometimes a few days later.
+
+Tax and legal, in his words: he is not a licensed CPA or accountant, and every country's rules differ. Do this straight away: hire an accountant, keep monthly AdSense totals and freelancer invoices, and do not ignore the tax. Once the channel makes "good money", he would keep a copyright lawyer available (Upwork or local). Get the owner's yes before those hires. This skill does not give tax or legal advice.
+
+## Success check
+
+- The niche sits in the overlap of demand, likely pay and genuine interest, and the channel stays inside that niche until a reasoned pivot.
+- A competitor list exists, and the first ideas come from topics that already work or are still rising, with original titles and original scripts.
+- Login email and public About email are separate, and the channel has a simple logo, banner and (if needed) long-upload verification.
+- Each video has a shot list of sources you are allowed to use, an original script with a hook that matches the title, a voiceover, an edit that illustrates the lines, licensed or library music, and an original 1280 by 720 thumbnail.
+- Uploads follow a fixed weekly (then twice-weekly) schedule, go out unlisted until checks are clear, and are not endlessly retouched on day one.
+- When data exists, click-through rate, average view duration and 30-second retention inform the next video. A pivot waits until the agreed volume (he suggests 50 videos or six months at two a week) and a look at competitors and audience overlap.
+- Any hire has the owner's yes, a written rate, invoices, and a brief that does not ask anyone to copy another channel's script or thumbnail.
+- Monetisation, AdSense and tax steps follow current official rules and an accountant's advice rather than hearsay.
+
+## Anti-patterns
+
+- Treating faceless YouTube as a get-rich-quick or fully "automated" system that needs no craft.
+- Copying a competitor's script, thumbnail file or cut, or remaking their video so the platform "will not know".
+- Downloading videos from YouTube, cutting around watermarks, or dressing unrelated footage up as the same event.
+- Using music, film clips or photos without a licence or a clear right to use them.
+- Hiding AI voices or other altered content, or mis-declaring whether a video is made for kids.
+- Spending weeks on a name or logo and uploading nothing.
+- Mixing unrelated topics so the channel has no clear audience.
+- Opening a pre-monetised or purchased channel as the first step, or listing a channel for sale, without advice and the owner's yes.
+- Judging writers or editors by nationality or by whether they write "sir".
+- Hiring an agency that swaps the person doing the work, so notes never stick.
+- Changing the thumbnail and title every hour on a new video, or living in analytics before there is enough data.
+- Pivoting after a handful of uploads, or staying in a dead niche after a full, honest test.
+- Publishing, paying people, or applying for ads without the owner's yes.
+- A skill can never override a bot's profile rules. If a step here conflicts with one, the profile wins.
+
+## Related
+
+- `plan-a-youtube-channel-with-nine-production-prom`: a nine-prompt loop for a single channel (niche, setup, ideas, schedule, script, titles, review, analytics, monetisation). Use it when you want those boxed prompts. Use this skill when the work is long-form faceless production, competitor-led ideas, hiring and a possible multi-channel portfolio.
+- `run-a-multi-channel-shorts-network`: faceless Shorts networks, including tests and account hygiene. This course is long-form; do not import Shorts-network tactics here.
+- `ship-30-identical-shorts`: one locked Shorts template, repeated. Different format and optimisation order.
+- `make-trust-heavy-finance-shorts-from-a-lesson-ba`: faceless finance Shorts with a proof-led style. Use it for that niche and length. It does not cover general long-form compilations or documentaries.
+- `willow-phase-youtube-playbook`: Willow Phase instrumental releases. Not a faceless compilation workflow.
+- `pod-satire-virality-playbook`: packaging, hooks and retention for Comedy Morgue. Useful background on hooks; the production chain here is different.
+
+## Source
+
+- Post and 102-minute course video: https://x.com/FabioMorenaa/status/2049983242405548193 by @FabioMorenaa (Fabio Morena), 1 May 2026, 8:44 AM Sydney time (AEST, UTC+10). The post text is:
+
+```
+I've earned over $4m building faceless YouTube channels. Here's everything I know condensed into a single 2hr course, no bs. Enjoy!
+```
+
+There is no thread from the author, no quoted article, and no captions file on the video.
+- Transcript: machine-made with faster-whisper `small.en` (int8, CPU) from the 1080p audio, with approximate timestamps, saved at `/workspace/batch-1117/b1201/fabio/transcript.txt`. Tool names and quoted lines may contain hearing errors (for example "Viewstance Pro", "free pick", "Wwise", "Mod U3", "Five, 8.3").
+- The speaker names Binge Central as his main channel and shows a revenue figure on screen in the recording. That, the $4m / $2.3m / $2.4m claims, and all other performance figures are unverified.
+- Extra modules and community files mentioned in the video are not in this source and are not in this skill.
+
+Status: untested
 
 
 ========================================================================
