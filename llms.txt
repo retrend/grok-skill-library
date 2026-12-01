@@ -1,6 +1,6 @@
 # Grok Bot Skill Library
 
-> 97 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
+> 99 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
 > Each skill is a Markdown file with YAML front matter (name, description) and step-by-step instructions.
 
 ## How to use this library
@@ -14,7 +14,7 @@
 
 All skills in one file: https://retrend.github.io/grok-skill-library/llms-full.txt
 Human browser with search: https://retrend.github.io/grok-skill-library/
-Last skill update: 2026-11-30
+Last skill update: 2026-12-01
 
 ## WebMCP tools
 
@@ -116,6 +116,7 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [skirmish-90s-rts-design-checklist](https://retrend.github.io/grok-skill-library/skills/skirmish-90s-rts-design-checklist.md): Use this when Skirmish pitches, designs or reviews a browser RTS, to check it still feels like a 90s real-time strategy game.
 - [stand-up-buzz-agent-workspace](https://retrend.github.io/grok-skill-library/skills/stand-up-buzz-agent-workspace.md): Use this when standing up a self-hosted Buzz workspace (block/buzz) so humans and AI agents share channels, search, Git, and automations on a relay you control.
 - [steer-creative-work-away-from-the-default-pick](https://retrend.github.io/grok-skill-library/skills/steer-creative-work-away-from-the-default-pick.md): Use this when a creative choice is left to you (names, slogans, hooks, ideas, poster or thumbnail looks, colour, layout, page or app design) or when work reads as generic, safe or 'typical AI'. Not for code, bug fixes or choices already made.
+- [steer-meta-ads-with-creatives-events-and-a-weekl](https://retrend.github.io/grok-skill-library/skills/steer-meta-ads-with-creatives-events-and-a-weekl.md): Use this when you run Meta (Facebook and Instagram) ads and need the current Andromeda and Advantage+ playbook: target with distinct creatives, send purchases through the Conversions API, optimise for the sale or a qualified lead, drop retired interest stacks, give each ad set enough events to learn, and run a weekly checklist.
 - [test-whether-ai-assistants-relay-an-ai-only-offe](https://retrend.github.io/grok-skill-library/skills/test-whether-ai-assistants-relay-an-ai-only-offe.md): Use this when you want to measure which AI assistants (Claude, ChatGPT, Perplexity) read your site and pass a specific offer or message on to buyers, and which page format they pick up best.
 - [track-which-ai-prompts-bring-you-customers](https://retrend.github.io/grok-skill-library/skills/track-which-ai-prompts-bring-you-customers.md): Use this when a product or service wants to learn how buyers find it through ChatGPT, Claude, Gemini or Perplexity, and to turn those exact prompts into tracking, comparison pages, gap outreach and an AI info page (Tally's playbook). Use with Steven's SEO and AEO Bible.
 - [treat-verification-as-critical-infrastructure](https://retrend.github.io/grok-skill-library/skills/treat-verification-as-critical-infrastructure.md): Use this when creating or maintaining an agent verification skill with pstack (/create-verification-skill, Build the Lever CLI, Feature Map, /maintain-verification-skill), preferring cloud agents over worktrees, or using verification in feature/perf/feedback loops.
@@ -125,4 +126,5 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [willow-phase-youtube-playbook](https://retrend.github.io/grok-skill-library/skills/willow-phase-youtube-playbook.md): Use this when Willow Phase packages, schedules, reviews or measures an ambient music single on YouTube, to know which saved YouTube skills apply, how to adapt them to short instrumental releases, and which tactics to skip.
 - [win-long-tail-ai-recommendations-with-narrow-q-a](https://retrend.github.io/grok-skill-library/skills/win-long-tail-ai-recommendations-with-narrow-q-a.md): Use this when a new or small brand can't break into AI assistants' answers for broad "best X" questions and you want to get named for narrow, problem-specific questions instead, measure which assistants pick it up, and optionally scale the winners into many pages with AI.
 - [write-a-cold-traffic-ad-from-a-17-element-brief](https://retrend.github.io/grok-skill-library/skills/write-a-cold-traffic-ad-from-a-17-element-brief.md): Use this when writing a direct-response video ad or VSL script for cold traffic (people who don't know the brand) and you need to work out what to say, in what order, before writing.
+- [write-a-prompt-for-a-literal-minded-astra-agent](https://retrend.github.io/grok-skill-library/skills/write-a-prompt-for-a-literal-minded-astra-agent.md): Use this when writing a prompt for GPT-6.2 Astra or any very literal model for an exhaustive audit, adversarial verification or deep architecture plan, and you need a no-fluff spec with defined terms, scope, an evidence contract and a fixed ranked output schema.
 - [write-linkedin-posts-that-collect-leads-not-like](https://retrend.github.io/grok-skill-library/skills/write-linkedin-posts-that-collect-leads-not-like.md): Use this when a B2B company or founder wants LinkedIn posts that book sales calls, and needs a post type, a fill-in template and a lead-magnet plan.
