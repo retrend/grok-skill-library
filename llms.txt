@@ -1,6 +1,6 @@
 # Grok Bot Skill Library
 
-> 99 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
+> 101 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
 > Each skill is a Markdown file with YAML front matter (name, description) and step-by-step instructions.
 
 ## How to use this library
@@ -14,7 +14,7 @@
 
 All skills in one file: https://retrend.github.io/grok-skill-library/llms-full.txt
 Human browser with search: https://retrend.github.io/grok-skill-library/
-Last skill update: 2026-12-01
+Last skill update: 2026-12-03
 
 ## WebMCP tools
 
@@ -54,6 +54,8 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [build-long-form-faceless-youtube-channels](https://retrend.github.io/grok-skill-library/skills/build-long-form-faceless-youtube-channels.md): Use this when starting or scaling a long-form faceless YouTube channel (compilations, documentaries, top tens or similar, with no face on camera): pick a niche, study competitors for ideas, produce the five pillars yourself first, then hire a team and, if it works, run more channels.
 - [build-motion-graphics-videos-with-claude-code](https://retrend.github.io/grok-skill-library/skills/build-motion-graphics-videos-with-claude-code.md): Use this when making launch promos, product updates, tweet-to-video or website-to-video motion graphics with a coding agent and an HTML or React video framework.
 - [bulk-launch-meta-ads-from-a-template-ad](https://retrend.github.io/grok-skill-library/skills/bulk-launch-meta-ads-from-a-template-ad.md): Use this when launching dozens to hundreds of Meta ad creatives a week across one or more brands — mirror a proven template ad’s settings, ingest a creative folder once, auto-pair aspect-ratio variants per placement, lock enhancement opt-outs, preview the build, then publish paused via the Marketing API or a bulk-import sheet, with an agent preparing and a human approving go-live.
+- [check-a-post-against-jonah-berger-s-six-sharing](https://retrend.github.io/grok-skill-library/skills/check-a-post-against-jonah-berger-s-six-sharing.md): Use this when you want a post, email, ad or page to be easier for people to share, and you want to check it against Jonah Berger's six rules and 26 lessons on why people pass things on.
+- [clean-up-a-vibecoded-website-with-a-design-check](https://retrend.github.io/grok-skill-library/skills/clean-up-a-vibecoded-website-with-a-design-check.md): Use this when an AI-built website looks generic and you want a fixed visual cleanup pass: eyebrows, type size, typeface, buttons, spacing, header, clutter, images, small interactions, dark mode and a short preloader, before adding new layouts or animations.
 - [comedy-morgue-cut-check](https://retrend.github.io/grok-skill-library/skills/comedy-morgue-cut-check.md): Use this when Pod Satire Studio starts a Comedy Morgue episode or Shorts batch, checks a cut before it is scheduled or shown to Steven, or handles his notes on a cut.
 - [comedy-morgue-script-method](https://retrend.github.io/grok-skill-library/skills/comedy-morgue-script-method.md): Use this when Pod Satire Studio writes or rewrites a Comedy Morgue or Comedy Ombudsman script, for an episode or a Short, or reviews one before it is narrated.
 - [cut-coding-agent-quota-burn-by-keeping-the-promp](https://retrend.github.io/grok-skill-library/skills/cut-coding-agent-quota-burn-by-keeping-the-promp.md): Use this when a coding agent (Antigravity, Gemini, T3 Code or similar) burns through its usage quota too fast and you want to cut cost per hour through prompt cache hits, batched code reads and capped tool output, without changing models.
