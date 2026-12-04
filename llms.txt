@@ -1,6 +1,6 @@
 # Grok Bot Skill Library
 
-> 101 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
+> 103 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
 > Each skill is a Markdown file with YAML front matter (name, description) and step-by-step instructions.
 
 ## How to use this library
@@ -14,7 +14,7 @@
 
 All skills in one file: https://retrend.github.io/grok-skill-library/llms-full.txt
 Human browser with search: https://retrend.github.io/grok-skill-library/
-Last skill update: 2026-12-03
+Last skill update: 2026-12-04
 
 ## WebMCP tools
 
@@ -65,6 +65,7 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [find-a-page-s-missing-queries-with-gsc-and-bing-](https://retrend.github.io/grok-skill-library/skills/find-a-page-s-missing-queries-with-gsc-and-bing-.md): Use this when refreshing one existing page for SEO and you want to find the search queries it misses or covers weakly, using both Google Search Console and Bing Webmaster Tools query exports plus a live results-page check.
 - [find-google-ai-feature-wins-with-tiered-search-c](https://retrend.github.io/grok-skill-library/skills/find-google-ai-feature-wins-with-tiered-search-c.md): Use this when you have a site's Google Search Console export and want ranked, data-only Claude prompts to grow Google AI Overview and AI Mode impressions: question headings, titles, positions 8 to 20, money pages, lost clicks, links, comparison pages, translations, hubs and missing pages.
 - [find-implicit-state-machines-in-a-codebase](https://retrend.github.io/grok-skill-library/skills/find-implicit-state-machines-in-a-codebase.md): Use this when you want an agent to hunt down implicit state machines in an app or game codebase, define each one, and return a short list plus a longer doc.
+- [find-linkedin-comments-that-ask-for-a-recommenda](https://retrend.github.io/grok-skill-library/skills/find-linkedin-comments-that-ask-for-a-recommenda.md): Use this when you want leads from public LinkedIn comments where someone asked for a recommendation, an alternative, or a replacement, and you want a short message that quotes their comment. Draft only.
 - [finish-long-tasks-with-a-seven-layer-harness](https://retrend.github.io/grok-skill-library/skills/finish-long-tasks-with-a-seven-layer-harness.md): Use this when a long coding-agent run (the source uses Claude Code) needs standing instructions, a reusable draft skill, source access, permissions, an evidence reviewer, set effort and a completion goal, with saved progress so the next session continues instead of starting over.
 - [follow-steven-s-seo-and-aeo-bible](https://retrend.github.io/grok-skill-library/skills/follow-steven-s-seo-and-aeo-bible.md): Use this when building, writing, auditing or measuring a site or page for Google rankings and AI-answer citations (ChatGPT, AI Overviews, Gemini, Perplexity, Claude, Copilot), including fixing wrong facts an AI states about a brand.
 - [gate-agents-with-a-calibrated-classifier](https://retrend.github.io/grok-skill-library/skills/gate-agents-with-a-calibrated-classifier.md): Use this when giving Grok Bots / agents a shared fast calibrated classifier (Jev-style) so expensive research, retries, and subagents only run after a routing gate.
@@ -129,4 +130,5 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [win-long-tail-ai-recommendations-with-narrow-q-a](https://retrend.github.io/grok-skill-library/skills/win-long-tail-ai-recommendations-with-narrow-q-a.md): Use this when a new or small brand can't break into AI assistants' answers for broad "best X" questions and you want to get named for narrow, problem-specific questions instead, measure which assistants pick it up, and optionally scale the winners into many pages with AI.
 - [write-a-cold-traffic-ad-from-a-17-element-brief](https://retrend.github.io/grok-skill-library/skills/write-a-cold-traffic-ad-from-a-17-element-brief.md): Use this when writing a direct-response video ad or VSL script for cold traffic (people who don't know the brand) and you need to work out what to say, in what order, before writing.
 - [write-a-prompt-for-a-literal-minded-astra-agent](https://retrend.github.io/grok-skill-library/skills/write-a-prompt-for-a-literal-minded-astra-agent.md): Use this when writing a prompt for GPT-6.2 Astra or any very literal model for an exhaustive audit, adversarial verification or deep architecture plan, and you need a no-fluff spec with defined terms, scope, an evidence contract and a fixed ranked output schema.
+- [write-a-short-story-from-several-unusual-premise](https://retrend.github.io/grok-skill-library/skills/write-a-short-story-from-several-unusual-premise.md): Use this when you want a short story from a topic, and you want several unusual premises generated first, one of them chosen, then a draft and an edit.
 - [write-linkedin-posts-that-collect-leads-not-like](https://retrend.github.io/grok-skill-library/skills/write-linkedin-posts-that-collect-leads-not-like.md): Use this when a B2B company or founder wants LinkedIn posts that book sales calls, and needs a post type, a fill-in template and a lead-magnet plan.
