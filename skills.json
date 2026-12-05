@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T12:11:45.674290+00:00",
-  "count": 103,
+  "generatedAt": "2026-12-05T18:55:57.166989+00:00",
+  "count": 105,
   "skills": [
     {
       "id": "ad-lab-research-and-production-playbook",
@@ -15,7 +15,7 @@
         "tiktok"
       ],
       "wordCount": 607,
-      "mtime": "2026-11-25T09:35:56.154392+00:00",
+      "mtime": "2026-12-05T18:55:12.371006+00:00",
       "hasSource": false
     },
     {
@@ -35,7 +35,7 @@
         "answers"
       ],
       "wordCount": 401,
-      "mtime": "2026-11-25T09:35:45.970342+00:00",
+      "mtime": "2026-12-05T18:55:03.661659+00:00",
       "hasSource": true
     },
     {
@@ -57,7 +57,7 @@
         "scoring"
       ],
       "wordCount": 487,
-      "mtime": "2026-11-25T09:35:03.942111+00:00",
+      "mtime": "2026-12-05T18:54:45.197201+00:00",
       "hasSource": true
     },
     {
@@ -76,7 +76,7 @@
         "verification"
       ],
       "wordCount": 499,
-      "mtime": "2026-11-25T09:36:18.982500+00:00",
+      "mtime": "2026-12-05T18:55:19.372166+00:00",
       "hasSource": true
     },
     {
@@ -96,7 +96,7 @@
         "design"
       ],
       "wordCount": 494,
-      "mtime": "2026-11-25T09:36:09.174454+00:00",
+      "mtime": "2026-12-05T18:55:51.458513+00:00",
       "hasSource": true
     },
     {
@@ -119,7 +119,7 @@
         "gemini"
       ],
       "wordCount": 4111,
-      "mtime": "2026-11-29T20:35:58.959818+00:00",
+      "mtime": "2026-12-05T18:55:53.114057+00:00",
       "hasSource": true
     },
     {
@@ -139,7 +139,7 @@
         "ai-search"
       ],
       "wordCount": 775,
-      "mtime": "2026-11-25T09:35:25.874239+00:00",
+      "mtime": "2026-12-05T18:55:36.091247+00:00",
       "hasSource": true
     },
     {
@@ -159,7 +159,7 @@
         "ousterhout"
       ],
       "wordCount": 397,
-      "mtime": "2026-11-25T09:35:44.046333+00:00",
+      "mtime": "2026-12-05T18:55:02.380638+00:00",
       "hasSource": true
     },
     {
@@ -181,7 +181,7 @@
         "ugc"
       ],
       "wordCount": 550,
-      "mtime": "2026-11-25T09:36:10.730461+00:00",
+      "mtime": "2026-12-05T18:55:51.036516+00:00",
       "hasSource": true
     },
     {
@@ -204,7 +204,7 @@
         "tiktok"
       ],
       "wordCount": 583,
-      "mtime": "2026-11-25T09:36:18.714499+00:00",
+      "mtime": "2026-12-05T18:55:19.159418+00:00",
       "hasSource": true
     },
     {
@@ -224,7 +224,7 @@
         "outreach"
       ],
       "wordCount": 693,
-      "mtime": "2026-11-25T09:35:24.498231+00:00",
+      "mtime": "2026-12-05T18:55:35.506440+00:00",
       "hasSource": true
     },
     {
@@ -245,7 +245,7 @@
         "ugc"
       ],
       "wordCount": 887,
-      "mtime": "2026-11-25T09:36:00.670413+00:00",
+      "mtime": "2026-12-05T18:55:09.303926+00:00",
       "hasSource": true
     },
     {
@@ -264,7 +264,7 @@
         "outreach"
       ],
       "wordCount": 480,
-      "mtime": "2026-11-25T09:35:07.214133+00:00",
+      "mtime": "2026-12-05T18:54:47.352481+00:00",
       "hasSource": true
     },
     {
@@ -283,7 +283,7 @@
         "content"
       ],
       "wordCount": 481,
-      "mtime": "2026-11-25T09:36:17.682494+00:00",
+      "mtime": "2026-12-05T18:55:18.065599+00:00",
       "hasSource": true
     },
     {
@@ -304,7 +304,7 @@
         "local"
       ],
       "wordCount": 1403,
-      "mtime": "2026-11-25T09:35:25.342236+00:00",
+      "mtime": "2026-12-05T18:55:36.322758+00:00",
       "hasSource": true
     },
     {
@@ -325,7 +325,7 @@
         "ai-search"
       ],
       "wordCount": 1527,
-      "mtime": "2026-11-25T09:36:13.554475+00:00",
+      "mtime": "2026-12-05T18:55:16.543060+00:00",
       "hasSource": true
     },
     {
@@ -344,7 +344,7 @@
         "youtube"
       ],
       "wordCount": 573,
-      "mtime": "2026-11-25T09:36:02.770423+00:00",
+      "mtime": "2026-12-05T18:55:11.615271+00:00",
       "hasSource": true
     },
     {
@@ -365,7 +365,7 @@
         "production"
       ],
       "wordCount": 1129,
-      "mtime": "2026-11-25T09:35:26.642243+00:00",
+      "mtime": "2026-12-05T18:55:36.643743+00:00",
       "hasSource": true
     },
     {
@@ -386,7 +386,7 @@
         "eleven"
       ],
       "wordCount": 2559,
-      "mtime": "2026-11-30T12:06:22.338331+00:00",
+      "mtime": "2026-12-05T18:55:00.170436+00:00",
       "hasSource": true
     },
     {
@@ -412,7 +412,7 @@
         "tiktok"
       ],
       "wordCount": 999,
-      "mtime": "2026-11-25T09:36:18.626498+00:00",
+      "mtime": "2026-12-05T18:55:19.079086+00:00",
       "hasSource": true
     },
     {
@@ -430,7 +430,7 @@
         "plugin"
       ],
       "wordCount": 1048,
-      "mtime": "2026-11-25T09:35:52.426374+00:00",
+      "mtime": "2026-12-05T18:55:41.673702+00:00",
       "hasSource": true
     },
     {
@@ -450,7 +450,7 @@
         "small"
       ],
       "wordCount": 823,
-      "mtime": "2026-11-25T09:35:46.858346+00:00",
+      "mtime": "2026-12-05T18:55:08.193617+00:00",
       "hasSource": true
     },
     {
@@ -470,7 +470,7 @@
         "shorts"
       ],
       "wordCount": 6351,
-      "mtime": "2026-11-30T14:00:06.765181+00:00",
+      "mtime": "2026-12-05T18:54:52.826004+00:00",
       "hasSource": true
     },
     {
@@ -492,7 +492,7 @@
         "design"
       ],
       "wordCount": 874,
-      "mtime": "2026-11-25T09:35:14.866176+00:00",
+      "mtime": "2026-12-05T18:55:25.583191+00:00",
       "hasSource": true
     },
     {
@@ -516,7 +516,7 @@
         "ads"
       ],
       "wordCount": 1253,
-      "mtime": "2026-11-25T09:36:02.814424+00:00",
+      "mtime": "2026-12-05T18:55:44.753026+00:00",
       "hasSource": true
     },
     {
@@ -537,7 +537,7 @@
         "post"
       ],
       "wordCount": 1653,
-      "mtime": "2026-12-03T12:37:45.480825+00:00",
+      "mtime": "2026-12-05T18:55:54.187122+00:00",
       "hasSource": true
     },
     {
@@ -557,7 +557,7 @@
         "design"
       ],
       "wordCount": 1375,
-      "mtime": "2026-12-03T12:23:22.075219+00:00",
+      "mtime": "2026-12-05T18:55:27.836429+00:00",
       "hasSource": true
     },
     {
@@ -573,7 +573,7 @@
         "shorts"
       ],
       "wordCount": 552,
-      "mtime": "2026-11-25T09:35:33.622280+00:00",
+      "mtime": "2026-12-05T18:54:52.417542+00:00",
       "hasSource": false
     },
     {
@@ -589,7 +589,7 @@
         "morgue"
       ],
       "wordCount": 1115,
-      "mtime": "2026-11-25T09:36:17.686494+00:00",
+      "mtime": "2026-12-05T18:55:18.064042+00:00",
       "hasSource": false
     },
     {
@@ -605,7 +605,7 @@
         "agent"
       ],
       "wordCount": 1165,
-      "mtime": "2026-11-29T08:11:24.144830+00:00",
+      "mtime": "2026-12-05T18:54:46.639114+00:00",
       "hasSource": true
     },
     {
@@ -625,7 +625,7 @@
         "codex"
       ],
       "wordCount": 353,
-      "mtime": "2026-11-25T09:35:43.638331+00:00",
+      "mtime": "2026-12-05T18:55:01.993292+00:00",
       "hasSource": true
     },
     {
@@ -644,7 +644,7 @@
         "design"
       ],
       "wordCount": 2239,
-      "mtime": "2026-11-25T09:35:01.490092+00:00",
+      "mtime": "2026-12-05T18:54:42.643821+00:00",
       "hasSource": true
     },
     {
@@ -671,7 +671,7 @@
         "workflows"
       ],
       "wordCount": 1490,
-      "mtime": "2026-11-25T09:35:56.546393+00:00",
+      "mtime": "2026-12-05T18:55:12.732836+00:00",
       "hasSource": true
     },
     {
@@ -691,7 +691,7 @@
         "page"
       ],
       "wordCount": 1073,
-      "mtime": "2026-11-25T09:35:15.018177+00:00",
+      "mtime": "2026-12-05T18:55:25.689956+00:00",
       "hasSource": true
     },
     {
@@ -712,7 +712,7 @@
         "google"
       ],
       "wordCount": 1690,
-      "mtime": "2026-11-25T09:35:13.642170+00:00",
+      "mtime": "2026-12-05T18:54:53.355242+00:00",
       "hasSource": true
     },
     {
@@ -733,7 +733,7 @@
         "engineering"
       ],
       "wordCount": 463,
-      "mtime": "2026-11-25T09:35:13.134167+00:00",
+      "mtime": "2026-12-05T18:54:52.675697+00:00",
       "hasSource": true
     },
     {
@@ -753,7 +753,7 @@
         "linkedin"
       ],
       "wordCount": 882,
-      "mtime": "2026-12-04T08:10:50.822464+00:00",
+      "mtime": "2026-12-05T18:55:33.151240+00:00",
       "hasSource": true
     },
     {
@@ -772,7 +772,7 @@
         "verification"
       ],
       "wordCount": 1184,
-      "mtime": "2026-11-25T09:36:00.966415+00:00",
+      "mtime": "2026-12-05T18:55:09.744683+00:00",
       "hasSource": true
     },
     {
@@ -788,7 +788,7 @@
         "ai-search"
       ],
       "wordCount": 6815,
-      "mtime": "2026-11-25T09:35:35.478290+00:00",
+      "mtime": "2026-12-05T18:55:30.083757+00:00",
       "hasSource": true
     },
     {
@@ -809,7 +809,7 @@
         "calibrated"
       ],
       "wordCount": 306,
-      "mtime": "2026-11-25T09:36:20.254497+00:00",
+      "mtime": "2026-12-05T18:55:20.675441+00:00",
       "hasSource": true
     },
     {
@@ -830,7 +830,7 @@
         "outreach"
       ],
       "wordCount": 1591,
-      "mtime": "2026-11-25T09:36:02.646423+00:00",
+      "mtime": "2026-12-05T18:55:44.559176+00:00",
       "hasSource": true
     },
     {
@@ -849,7 +849,7 @@
         "verification"
       ],
       "wordCount": 567,
-      "mtime": "2026-11-25T09:35:25.898239+00:00",
+      "mtime": "2026-12-05T18:55:36.643743+00:00",
       "hasSource": true
     },
     {
@@ -869,7 +869,7 @@
         "traffic"
       ],
       "wordCount": 625,
-      "mtime": "2026-11-25T09:36:19.266502+00:00",
+      "mtime": "2026-12-05T18:55:19.721032+00:00",
       "hasSource": true
     },
     {
@@ -889,7 +889,7 @@
         "drafts"
       ],
       "wordCount": 1090,
-      "mtime": "2026-11-28T12:49:39.536574+00:00",
+      "mtime": "2026-12-05T18:55:35.316840+00:00",
       "hasSource": true
     },
     {
@@ -909,7 +909,7 @@
         "realistic"
       ],
       "wordCount": 238,
-      "mtime": "2026-11-25T09:35:13.506169+00:00",
+      "mtime": "2026-12-05T18:54:53.205277+00:00",
       "hasSource": true
     },
     {
@@ -925,7 +925,7 @@
         "request"
       ],
       "wordCount": 256,
-      "mtime": "2026-11-25T09:36:12.678470+00:00",
+      "mtime": "2026-12-05T18:55:49.666236+00:00",
       "hasSource": false
     },
     {
@@ -946,7 +946,7 @@
         "content"
       ],
       "wordCount": 958,
-      "mtime": "2026-11-25T09:35:51.950371+00:00",
+      "mtime": "2026-12-05T18:55:41.408854+00:00",
       "hasSource": true
     },
     {
@@ -962,7 +962,7 @@
         "scout"
       ],
       "wordCount": 488,
-      "mtime": "2026-11-25T09:35:37.202298+00:00",
+      "mtime": "2026-12-05T18:54:55.734444+00:00",
       "hasSource": false
     },
     {
@@ -982,7 +982,7 @@
         "engagers"
       ],
       "wordCount": 1335,
-      "mtime": "2026-11-25T09:36:04.862433+00:00",
+      "mtime": "2026-12-05T18:55:42.480901+00:00",
       "hasSource": true
     },
     {
@@ -1002,7 +1002,7 @@
         "content"
       ],
       "wordCount": 1947,
-      "mtime": "2026-11-29T12:16:18.897012+00:00",
+      "mtime": "2026-12-05T18:55:00.257186+00:00",
       "hasSource": true
     },
     {
@@ -1023,7 +1023,7 @@
         "shorts"
       ],
       "wordCount": 2443,
-      "mtime": "2026-11-27T02:28:23.739259+00:00",
+      "mtime": "2026-12-05T18:54:47.593688+00:00",
       "hasSource": true
     },
     {
@@ -1044,7 +1044,7 @@
         "shorts"
       ],
       "wordCount": 726,
-      "mtime": "2026-11-25T09:35:33.822281+00:00",
+      "mtime": "2026-12-05T18:54:52.574455+00:00",
       "hasSource": true
     },
     {
@@ -1065,7 +1065,7 @@
         "ugc"
       ],
       "wordCount": 386,
-      "mtime": "2026-11-25T09:36:10.458460+00:00",
+      "mtime": "2026-12-05T18:55:50.570889+00:00",
       "hasSource": true
     },
     {
@@ -1081,7 +1081,7 @@
         "dream"
       ],
       "wordCount": 1371,
-      "mtime": "2026-11-25T09:36:23.158431+00:00",
+      "mtime": "2026-12-05T18:55:01.825512+00:00",
       "hasSource": false
     },
     {
@@ -1102,7 +1102,7 @@
         "outreach"
       ],
       "wordCount": 513,
-      "mtime": "2026-11-25T09:35:06.922131+00:00",
+      "mtime": "2026-12-05T18:54:46.456191+00:00",
       "hasSource": true
     },
     {
@@ -1122,7 +1122,7 @@
         "deep"
       ],
       "wordCount": 194,
-      "mtime": "2026-11-25T09:35:26.238241+00:00",
+      "mtime": "2026-12-05T18:55:36.367722+00:00",
       "hasSource": true
     },
     {
@@ -1141,7 +1141,7 @@
         "outreach"
       ],
       "wordCount": 1262,
-      "mtime": "2026-11-25T09:35:42.122323+00:00",
+      "mtime": "2026-12-05T18:55:00.643835+00:00",
       "hasSource": true
     },
     {
@@ -1164,7 +1164,7 @@
         "shorts"
       ],
       "wordCount": 1142,
-      "mtime": "2026-11-25T09:35:01.730094+00:00",
+      "mtime": "2026-12-05T18:54:42.739064+00:00",
       "hasSource": true
     },
     {
@@ -1180,7 +1180,7 @@
         "markifact"
       ],
       "wordCount": 183,
-      "mtime": "2026-11-25T09:36:02.866424+00:00",
+      "mtime": "2026-12-05T18:55:44.805065+00:00",
       "hasSource": false
     },
     {
@@ -1197,7 +1197,7 @@
         "shorts"
       ],
       "wordCount": 567,
-      "mtime": "2026-11-25T09:35:02.422100+00:00",
+      "mtime": "2026-12-05T18:54:43.974956+00:00",
       "hasSource": false
     },
     {
@@ -1217,7 +1217,7 @@
         "prompting"
       ],
       "wordCount": 972,
-      "mtime": "2026-11-25T09:36:18.442498+00:00",
+      "mtime": "2026-12-05T18:55:18.875401+00:00",
       "hasSource": true
     },
     {
@@ -1237,7 +1237,7 @@
         "kurzgesagt"
       ],
       "wordCount": 3505,
-      "mtime": "2026-11-25T09:35:46.670346+00:00",
+      "mtime": "2026-12-05T18:55:04.327519+00:00",
       "hasSource": true
     },
     {
@@ -1253,7 +1253,7 @@
         "outreach"
       ],
       "wordCount": 568,
-      "mtime": "2026-11-25T09:35:03.778110+00:00",
+      "mtime": "2026-12-05T18:54:45.038901+00:00",
       "hasSource": true
     },
     {
@@ -1272,7 +1272,7 @@
         "outreach"
       ],
       "wordCount": 882,
-      "mtime": "2026-11-25T09:36:09.022453+00:00",
+      "mtime": "2026-12-05T18:55:51.247854+00:00",
       "hasSource": true
     },
     {
@@ -1294,7 +1294,7 @@
         "design"
       ],
       "wordCount": 1337,
-      "mtime": "2026-11-25T09:36:04.794433+00:00",
+      "mtime": "2026-12-05T18:55:46.017127+00:00",
       "hasSource": true
     },
     {
@@ -1315,7 +1315,7 @@
         "engineer"
       ],
       "wordCount": 521,
-      "mtime": "2026-11-25T09:36:04.318431+00:00",
+      "mtime": "2026-12-05T18:55:13.267338+00:00",
       "hasSource": true
     },
     {
@@ -1335,7 +1335,7 @@
         "drafts"
       ],
       "wordCount": 604,
-      "mtime": "2026-11-25T09:36:00.962415+00:00",
+      "mtime": "2026-12-05T18:55:09.734903+00:00",
       "hasSource": true
     },
     {
@@ -1351,7 +1351,7 @@
         "review"
       ],
       "wordCount": 376,
-      "mtime": "2026-11-25T09:36:21.426470+00:00",
+      "mtime": "2026-12-05T18:55:17.055632+00:00",
       "hasSource": false
     },
     {
@@ -1371,7 +1371,7 @@
         "content"
       ],
       "wordCount": 507,
-      "mtime": "2026-11-25T09:35:01.526093+00:00",
+      "mtime": "2026-12-05T18:54:42.656625+00:00",
       "hasSource": true
     },
     {
@@ -1391,7 +1391,7 @@
         "order"
       ],
       "wordCount": 3444,
-      "mtime": "2026-11-29T02:58:17.716826+00:00",
+      "mtime": "2026-12-05T18:55:57.089553+00:00",
       "hasSource": true
     },
     {
@@ -1411,7 +1411,7 @@
         "signal"
       ],
       "wordCount": 1215,
-      "mtime": "2026-11-25T09:35:51.950371+00:00",
+      "mtime": "2026-12-05T18:55:08.757557+00:00",
       "hasSource": true
     },
     {
@@ -1431,7 +1431,7 @@
         "landing-pages"
       ],
       "wordCount": 423,
-      "mtime": "2026-11-25T09:35:22.446220+00:00",
+      "mtime": "2026-12-05T18:55:33.416362+00:00",
       "hasSource": true
     },
     {
@@ -1450,7 +1450,7 @@
         "content"
       ],
       "wordCount": 861,
-      "mtime": "2026-11-25T09:35:55.722389+00:00",
+      "mtime": "2026-12-05T18:55:11.983470+00:00",
       "hasSource": true
     },
     {
@@ -1471,7 +1471,7 @@
         "landing-pages"
       ],
       "wordCount": 976,
-      "mtime": "2026-11-25T09:35:52.806376+00:00",
+      "mtime": "2026-12-05T18:55:09.419034+00:00",
       "hasSource": true
     },
     {
@@ -1491,7 +1491,7 @@
         "shorts"
       ],
       "wordCount": 324,
-      "mtime": "2026-11-25T09:36:10.490460+00:00",
+      "mtime": "2026-12-05T18:55:52.899849+00:00",
       "hasSource": true
     },
     {
@@ -1506,7 +1506,7 @@
         "youtube"
       ],
       "wordCount": 1349,
-      "mtime": "2026-11-25T09:35:45.366339+00:00",
+      "mtime": "2026-12-05T18:55:03.499570+00:00",
       "hasSource": true
     },
     {
@@ -1527,7 +1527,7 @@
         "tiktok"
       ],
       "wordCount": 735,
-      "mtime": "2026-11-25T09:35:53.310378+00:00",
+      "mtime": "2026-12-05T18:55:09.768523+00:00",
       "hasSource": true
     },
     {
@@ -1549,7 +1549,27 @@
         "outreach"
       ],
       "wordCount": 2116,
-      "mtime": "2026-11-25T09:36:12.982472+00:00",
+      "mtime": "2026-12-05T18:55:53.362511+00:00",
+      "hasSource": true
+    },
+    {
+      "id": "run-an-animated-character-reels-account-with-gem",
+      "name": "Run an animated character reels account with Gemini",
+      "description": "Use this when starting an Instagram plus Facebook account of short animated reels starring one original character in a niche: hand warm-up, a character turnaround, a code-built animation rig, a weekly reels skill remaking proven formats, drafted scheduling and a Sunday review.",
+      "body": "# Run an animated character reels account with Gemini\n\nUse this when you're starting a new Instagram account, cross-posted to a Facebook page, built on short animated reels of one original character in a niche. An agent writes a small Python and FFmpeg animation rig once. After that, a saved skill turns formats that already went viral in the niche into a week of reels.\n\nThe source uses Gemini 4 Neon in Google Antigravity, ChatGPT image generation, Fish Audio for the voice, and Postiz to schedule. The method doesn't depend on those tools: any coding agent that can run Python and FFmpeg can build the rig. The author first made reels with Claude and says views held after the switch to Gemini.\n\n## Inputs\n\n- `<NICHE>`: for example golf.\n- `<AUDIENCE_REGION>`: for example the US.\n- `<VIBE>` and `<PERSONALITY>`: the character brief.\n- `<REFS>`: 2 to 3 saved character-design references.\n- `<POSES>`: the niche poses the character needs. Golf uses address, takeaway, top of the backswing and impact.\n- `<VECTOR_SHAPES>`: the shapes the rig draws. Golf uses lines, dots, a ball with a flight path, and a top-down hole with fairway, green, water, bunker and trees.\n\n## Steps\n\n### 1. Set up the account\n\n1. Create a new Instagram account and a Facebook page, then link them in Instagram's Accounts Center so every reel cross-posts. Steven does this himself.\n2. Don't post yet. The author says a brand-new account shown to random people starts with bad signals.\n\n### 2. Warm up the account by hand (2 to 3 days)\n\n3. Get a list of search terms. Prompt, quoted with the slots converted:\n\n```text\nI'm starting a new Instagram account in the <NICHE> niche, for an audience in <AUDIENCE_REGION>.  Write me 30 search terms these people type into Instagram and TikTok search. Mix:\n- 10 beginner problems (\"how to stop slicing\")\n- 10 things they want (\"break 100\", \"golf swing tips\")\n- 5 creator/brand types they follow\n- 5 local terms (city + golf, e.g. \"golf nyc\")\nOne per line, lowercase, no hashtags.\n```\n\n4. For 2 to 3 days, use the account like a real person in the niche. Search the terms, watch videos to the end, like, save and comment on good ones, and follow creators and brands in the target region. The author says to do this by hand, with no bots. The author used no VPN. Warm-up is done when the Explore page is entirely the niche.\n5. While scrolling, screenshot every video whose views are far above its account's follower count. Save them in a `research/` folder for format research later.\n\n### 3. Design the character\n\n6. Search Pinterest for \"character design\", \"<NICHE> character design\" and \"flat character turnaround\". Collect a vibe, then pick the top 2 or 3 as `<REFS>`.\n7. Attach `<REFS>` to an image model and ask for a turnaround sheet. Prompt, quoted:\n\n```text\nCreate an original character for a <NICHE> social media account.\nMatch the style, look and outfit of the attached images. Do not copy\nany existing character or brand.\n\nThe vibe: <VIBE>.\nPersonality: <PERSONALITY>.\n\nOutput a character turnaround sheet on a plain background: front, side\nand back view, full body head to shoes. Same proportions and colors in\nevery view. No logos, no text, no background details.\n```\n\n8. In the same chat, ask for separate pose files. Prompt, quoted (golf poses shown):\n\n```text\nNow give me each view as its own image: same character, same size,\ntransparent background, feet on the same line. Front, side, back. Then\n4 golf poses holding a club, face-on: address, takeaway (club parallel\nto the ground), top of the backswing, and impact. Same outfit and\nstripes in every pose, the club the same length every time.\n```\n\nSave the PNGs in `character/`.\n\n### 4. Have an agent build the animation rig once\n\n9. Open an empty project folder with `character/` inside it. Python and FFmpeg must be installed. Prompt, quoted with the slot converted:\n\n```text\nBuild me a tiny animation studio in this folder that renders vertical\nInstagram reels from code. No paid tools. Use Python (or Swift on a Mac) plus ffmpeg.\n\n1. A shared \"rig\" that can:\n- draw a background (flat color or a photo)\n- place my character PNGs from character/ at a position and scale\n- move them pose to pose: hold, ease in/out, a small squash on landing\n- draw simple vector shapes: <VECTOR_SHAPES>\n- draw a big hook headline at the top and a thought bubble next to the character - keep all text out of the bottom 20% and the right 15% (Reels UI)\n\n2. One file per episode with a timeline: what appears, when, for how long, in seconds.\n\n3. Use the Fish Audio read in the episode's narration.mp3 as the soundtrack. Time each pose and caption to the line it goes with, and let the last word finish before the video ends.\n\n4. A render.sh that outputs 1080x1920, 30 fps, H.264 High, yuv420p, AAC 48 kHz, a keyframe every 2 seconds, fast start.\n\n5. A check.sh that refuses any file that doesn't match that spec. Render a 5-second test: my character walks on, swings, a ball flies off, headline \"TEST\". Show me 3 still frames before the full render.\n```\n\n10. Fix the test in plain words. The author's agent got it wrong twice: the character was too small, and text sat under the Reels buttons.\n11. Lessons from the source:\n    - Use a keyframe every 2 seconds and 48 kHz audio, with no moving film grain. Instagram's re-encode softened an early reel.\n    - If a real object is in frame, such as a golf bag or a chair, scale the character to it so it doesn't look like a toy.\n\n### 5. Save the weekly reels skill\n\n12. Save this in the animation project as the agent's skill file. In Antigravity that's `.agents/skills/character-reels/SKILL.md`, run with `/character-reels`. Quoted with the slot converted:\n\n```text\n---\nname: character-reels\ndescription: Make short vertical animated reels starring our character, based on formats that already perform in the <NICHE> niche. Use when I say \"make this week's reels\" or \"make a reel about X\".\n---\n\nInputs: the character/ folder, the rig in this project, the niche (<NICHE>).\n\nSteps:\n1. Look at the reels I saved in research/ (screenshots or links). For each, write down: the hook in the first 2 seconds, the length, the structure (setup, twist, payoff), views vs the account's followers, and why people share or save it.\n2. Pick the 3 formats that repeat most often across them.\n3. For each format, write a short script for our character that sounds natural out loud. Give me the exact lines to paste into Fish Audio. Keep the structure, change the story. Never reuse anyone's footage, lines, drawings or audio.\n4. Once I add the Fish Audio read to the episode folder as narration.mp3, build a 9:16 timeline around the recording. Aim for 7 to 15 seconds. If the read runs long, shorten the script before rendering. Keep the character exactly as in character/: same proportions, colors and outline. Never redraw it.\n5. The first 1 to 2 seconds must show the action and the hook. No intro, no logo, no \"hey guys\".\n6. Render 3 still frames (start, middle, end) and show them to me before the full render. Then render and run check.sh. Only a PASS counts.\n7. Output: the video file, a caption (the hook as a question, one line of value, \"save this for your next round\"), and 3 to 5 niche hashtags.\n```\n\n13. For each reel, record the script as voice-over with a voice that sounds like a friend giving a tip. Save it as `narration.mp3` in that episode's folder. Any voice tool will do. The source uses Fish Audio. (Tool choice added, not in source.)\n14. Approve the first video, then ask for 7, one per day.\n\n### 6. Schedule the week as drafts\n\n15. Post once a day. The author tested New York mornings, noons and evenings for a few days each, and mornings did best for golf. Test times for your own audience.\n16. The author connects Postiz through its MCP and sends this prompt, quoted with the slots converted:\n\n```text\nSchedule the 7 videos in out/week-<N>/ in Postiz, one per day starting <START_DAY> at <TIME_AND_TIMEZONE>. Post each one to Instagram and the Facebook page. Use the caption from each video's .txt file. Shift each time by a few random minutes so it's never the exact same minute two days in a row. Save them as drafts, then list the week back to me.\n```\n\n17. Keep them as drafts. Click through the calendar to check each caption matches its video before approving. Steven approves and publishes. Don't connect Postiz or any other scheduler unless Steven asks.\n\n### 7. Sunday check-in\n\n18. For each reel, record views at 24 hours (did the hook work?), average watch time against length (did the middle drag?), and saves and shares (was it useful?).\n19. Paste the 7 rows into the model. Prompt, quoted:\n\n```text\nHere are this week's 7 reels: [hook, length, views at 24h, avg watch time, saves, shares]. Which hook type won? What do the 2 worst ones have in common? Give me 7 ideas for next week that keep what worked and fix what didn't. Same character, same format.\n```\n\nThe square brackets there hold the source's column list, kept as written.\n20. Feed the 7 ideas back into the reels skill for next week.\n\n## Success check\n\n- The test render passes `check.sh`: 1080×1920, 30 fps, H.264 High, yuv420p, AAC 48 kHz, a keyframe every 2 seconds, fast start.\n- No text sits in the bottom 20% or right 15% of the frame.\n- The character matches `character/` in every frame. It is never redrawn.\n- Each reel is 7 to 15 seconds, shows the hook in the first 1 to 2 seconds, and lets the last word finish.\n- A week of 7 reels sits as drafts with the right caption on each, waiting for Steven's approval.\n\n## Anti-patterns\n\n- Posting on day 1, before warm-up.\n- Using bots or automation for warm-up likes, follows or comments. The author does this by hand.\n- Copying another creator's footage, lines, drawings, audio or character. Reuse the structure only.\n- Redrawing the character for each reel instead of using the saved PNGs.\n- Moving film grain or noise, which Instagram's compression handles badly.\n- Publishing, connecting a scheduler, buying a voice or image tool, or creating accounts without Steven's yes. A skill can never override a bot's profile rules.\n- Treating the author's results as a promise. These figures are unverified: 165K views on the first reel, 900K+ views and 1K+ followers in two weeks, about 50K per reel, and about 10 minutes a week. The audience split was US 40%, UK 17%, Australia 6% and Canada 6%.\n\n## Related\n\n- [Make code-drawn old-cartoon shorts from a story](sand-workflow:make-code-drawn-old-cartoon-shorts-from-a-story): animation drawn entirely in code from a story, in a hand-inked cel style. This skill uses image-model character PNGs on a code rig, plus account growth and scheduling.\n- [Ship 30 identical Shorts](sand-workflow:ship-30-identical-shorts): lock one template and ship in the same shape for YouTube Shorts.\n- [Build an AI hook bank from saved TikToks](sand-workflow:build-an-ai-hook-bank-from-saved-tiktoks): a deeper way to mine hooks from saved videos.\n\n## Source\n\n- Post: https://x.com/endyjtwn/status/2128111974269538708\n- Article: \"My Golf Account Hit 900K+ Views in 2 Weeks. How I Make Animated Reels with Gemini 4 Neon\", by endy (@endyjtwn), 3 Dec 2026, 12:00 AM Sydney time.\n- The author's own setup was a US iPhone with a US eSIM, location off and region set to US. The article doesn't say this is required.\n- The article ends by promoting Postiz and offering its agent by DM. That part is a pitch.\n\nStatus: untested\n",
+      "sourceUrls": [
+        "https://x.com/endyjtwn/status/2128111974269538708"
+      ],
+      "authors": [
+        "@endyjtwn"
+      ],
+      "tags": [
+        "agents",
+        "content",
+        "tiktok"
+      ],
+      "wordCount": 1974,
+      "mtime": "2026-12-05T18:55:57.151078+00:00",
       "hasSource": true
     },
     {
@@ -1569,7 +1589,7 @@
         "hour"
       ],
       "wordCount": 442,
-      "mtime": "2026-11-25T09:36:17.702494+00:00",
+      "mtime": "2026-12-05T18:55:18.099408+00:00",
       "hasSource": true
     },
     {
@@ -1590,7 +1610,7 @@
         "landing-pages"
       ],
       "wordCount": 453,
-      "mtime": "2026-11-25T09:35:35.806291+00:00",
+      "mtime": "2026-12-05T18:54:54.231468+00:00",
       "hasSource": true
     },
     {
@@ -1612,7 +1632,7 @@
         "ugc"
       ],
       "wordCount": 621,
-      "mtime": "2026-11-25T09:36:04.030429+00:00",
+      "mtime": "2026-12-05T18:55:12.946409+00:00",
       "hasSource": true
     },
     {
@@ -1633,7 +1653,7 @@
         "outbound"
       ],
       "wordCount": 1442,
-      "mtime": "2026-11-25T09:35:07.542135+00:00",
+      "mtime": "2026-12-05T18:54:47.701714+00:00",
       "hasSource": true
     },
     {
@@ -1653,7 +1673,7 @@
         "workflows"
       ],
       "wordCount": 1440,
-      "mtime": "2026-11-26T21:37:59.052467+00:00",
+      "mtime": "2026-12-05T18:55:20.789523+00:00",
       "hasSource": true
     },
     {
@@ -1672,7 +1692,7 @@
         "outreach"
       ],
       "wordCount": 859,
-      "mtime": "2026-11-25T09:35:16.970188+00:00",
+      "mtime": "2026-12-05T18:55:26.858548+00:00",
       "hasSource": true
     },
     {
@@ -1694,7 +1714,7 @@
         "outreach"
       ],
       "wordCount": 5211,
-      "mtime": "2026-11-26T02:18:29.457235+00:00",
+      "mtime": "2026-12-05T18:54:47.276402+00:00",
       "hasSource": true
     },
     {
@@ -1714,7 +1734,7 @@
         "shorts"
       ],
       "wordCount": 416,
-      "mtime": "2026-11-25T09:35:45.790341+00:00",
+      "mtime": "2026-12-05T18:55:03.486633+00:00",
       "hasSource": true
     },
     {
@@ -1735,7 +1755,7 @@
         "youtube"
       ],
       "wordCount": 492,
-      "mtime": "2026-11-25T09:36:17.566494+00:00",
+      "mtime": "2026-12-05T18:55:17.943093+00:00",
       "hasSource": true
     },
     {
@@ -1751,7 +1771,7 @@
         "checklist"
       ],
       "wordCount": 186,
-      "mtime": "2026-11-25T09:36:13.666475+00:00",
+      "mtime": "2026-12-05T18:55:16.795894+00:00",
       "hasSource": false
     },
     {
@@ -1771,7 +1791,7 @@
         "workflows"
       ],
       "wordCount": 213,
-      "mtime": "2026-11-25T09:35:42.266324+00:00",
+      "mtime": "2026-12-05T18:55:00.874762+00:00",
       "hasSource": true
     },
     {
@@ -1791,7 +1811,7 @@
         "ai-search"
       ],
       "wordCount": 1751,
-      "mtime": "2026-11-25T09:36:48.918066+00:00",
+      "mtime": "2026-12-05T18:55:56.174587+00:00",
       "hasSource": true
     },
     {
@@ -1811,7 +1831,28 @@
         "ads"
       ],
       "wordCount": 3195,
-      "mtime": "2026-12-01T02:04:24.331950+00:00",
+      "mtime": "2026-12-05T18:55:41.048512+00:00",
+      "hasSource": true
+    },
+    {
+      "id": "swap-vague-ui-prompts-for-precise-design-terms",
+      "name": "Swap vague UI prompts for precise design terms",
+      "description": "Use this when asking an AI to build or fix an app or page UI, to replace vague words like clean, modern or nicer with named design rules: hierarchy, 8-point grid, type scale, one accent colour, contrast, empty and loading states, affordance and restraint.",
+      "body": "# Swap vague UI prompts for precise design terms\n\nUse this when you're asking an AI to build or fix an app or page UI. Instead of a vague request like \"make it look clean\", name the design rule you want. The source carousel gives 12 vague prompts, each paired with a precise one and the result to expect.\n\n## Inputs\n\n- `<SCREEN>`: the screen, page or component being built or fixed.\n- `<ACCENT>`: the one accent colour, if it's already chosen.\n\n## Steps\n\n1. Read the UI request before you send it. Find any vague wording such as \"clean\", \"modern\", \"nicer\", \"better\", \"colourful\", \"stand out\" or \"add animations\".\n2. Swap each vague phrase for the precise prompt from the table. The prompts are quoted from the source.\n\n| Term | Vague prompt | Precise prompt | Expected result |\n| --- | --- | --- | --- |\n| Visual hierarchy | \"make it look clean\" | \"one clear visual hierarchy: one headline, one primary button, everything else quieter\" | the eye knows where to go first |\n| Whitespace | \"make it look modern\" | \"double the whitespace between sections; let it breathe\" | calm, and it feels expensive |\n| 8-point grid | \"fix the spacing\" | \"use an 8-point grid: every margin and padding a multiple of 8\" | everything lines up |\n| Type scale | \"make the text look better\" | \"use a type scale with a 1.25 ratio and at most 5 sizes\" | text that looks intentional |\n| One accent colour | \"make it colourful\" | \"neutral greys plus one accent colour, used only for actions\" | the button is obvious |\n| Contrast ratio | \"make the grey text subtle\" | \"body text must pass WCAG AA contrast, at least 4.5:1\" | readable for everyone |\n| Optical alignment | \"centre the play icon\" | \"align it optically, not mathematically\" | it looks centred to the eye |\n| Empty state | \"build the dashboard\" | \"design the empty state: explain what goes here, plus one action to start\" | new users know what to do |\n| Skeleton screen | \"add a loading spinner\" | \"use skeleton screens shaped like the real content\" | it feels faster |\n| Micro-interaction | \"add animations\" | \"one subtle micro-interaction: 150ms ease-out when a button is pressed\" | alive, not noisy |\n| Affordance | \"make the buttons nicer\" | \"give buttons clear affordance: filled, rounded, with a pressed state\" | people know what to tap |\n| Restraint | \"make it stand out\" | \"show restraint: remove one effect from every component\" | calm, premium, intentional |\n\n3. For a new `<SCREEN>`, put these six precise prompts in the first brief: visual hierarchy, 8-point grid, type scale, one accent colour (`<ACCENT>`), contrast ratio and affordance. Add empty state and skeleton screen if the screen loads or shows user data. (added, not in source)\n4. For a fix pass, send only the rows that match what looks wrong, one or two at a time, so you can see which change did what. (added, not in source)\n5. Check the result against each rule you sent before you accept it.\n\n## What each term means\n\nParaphrased from the carousel.\n\n- Visual hierarchy: the most important thing looks the most important. AI gives every element the same weight. If everything is loud, nothing is.\n- Whitespace: the empty space around things, which is what makes them readable. AI fills every gap. Treat space as a design element.\n- 8-point grid: every spacing value is 8, 16, 24, 32 and so on. AI picks numbers one at a time that look messy together.\n- Type scale: a fixed set of font sizes, each a set ratio bigger than the last. AI invents a new size every time it needs one.\n- One accent colour: the whole UI stays quiet except the thing you want clicked. Colour is a signal, so use it once.\n- Contrast ratio: how much text stands out from its background. Pale grey text looks elegant but can't be read. Unreadable isn't minimal, it's broken.\n- Optical alignment: adjust things so they look right to the eye, even when the numbers don't match. A triangle's weight sits off-centre, so a play icon is nudged slightly right.\n- Empty state: what a screen shows before there's any content. It's the real welcome screen, for example \"No projects yet. Create your first one\" with one button.\n- Skeleton screen: grey shapes where content will appear while it loads. Showing the shape of what's coming makes the wait feel shorter.\n- Micro-interaction: a tiny response to one action, like a button pressing in. Motion should answer the user rather than perform for them.\n- Affordance: an element looks like what it does, so a button looks pressable. If people have to guess what's clickable, the design failed.\n- Restraint: choosing what to leave out. AI adds every effect it knows, which is why it looks AI-made.\n\n## Success check\n\n- The brief names rules instead of moods. It has no \"clean\", \"modern\" or \"nicer\" left in it.\n- Spacing values are multiples of 8.\n- The page uses no more than 5 font sizes.\n- One accent colour appears, and only on actions.\n- Body text contrast is at least 4.5:1. Check it with a contrast checker rather than by eye. (added, not in source)\n- Screens with no data have an empty state with one action.\n\n## Anti-patterns\n\n- Sending every row at once on a fix pass. You won't know which change helped.\n- Treating the table's numbers (1.25, 5 sizes, 150ms, 4.5:1) as the only right values. They're sensible defaults from the source. A design system that's already set wins.\n- Trading one cliché for another, such as a purple gradient for a grey-and-one-accent look on every project. See the steer-creative skill below.\n- Following a skill over a bot's profile rules. A skill can never override them.\n\n## Related\n\n- [Clean up a vibecoded website with a design checklist](sand-workflow:clean-up-a-vibecoded-website-with-a-design-check): a fixed cleanup pass for a whole AI-built website. This skill gives the precise wording to use in any UI prompt, and adds rules that one lacks: contrast ratio, empty state, skeleton screen, optical alignment and affordance.\n- [Research-first landing page design](sand-workflow:research-first-landing-page-design): gather references before designing a landing page.\n- [Steer creative work away from the default pick](sand-workflow:steer-creative-work-away-from-the-default-pick): move the creative choices off the default.\n\n## Source\n\n- Post: https://x.com/vineerpasam/status/2128862314304823655\n- Author: Vineer (@vineerpasam), 5 Dec 2026, 1:41 AM Sydney time. A 12-image carousel titled \"I have been collecting the words that stop AI from building ugly UIs\".\n- It quotes the author's earlier post on code terms (https://x.com/vineerpasam/status/2128536866387636702), which this skill doesn't cover.\n\nStatus: untested\n",
+      "sourceUrls": [
+        "https://x.com/vineerpasam/status/2128862314304823655",
+        "https://x.com/vineerpasam/status/2128536866387636702"
+      ],
+      "authors": [
+        "@vineerpasam"
+      ],
+      "tags": [
+        "content",
+        "swap",
+        "vague"
+      ],
+      "wordCount": 1134,
+      "mtime": "2026-12-05T18:55:57.166989+00:00",
       "hasSource": true
     },
     {
@@ -1832,7 +1873,7 @@
         "ai-search"
       ],
       "wordCount": 602,
-      "mtime": "2026-11-25T09:35:46.154343+00:00",
+      "mtime": "2026-12-05T18:55:04.329702+00:00",
       "hasSource": true
     },
     {
@@ -1853,7 +1894,7 @@
         "ai-search"
       ],
       "wordCount": 932,
-      "mtime": "2026-11-25T17:42:30.197260+00:00",
+      "mtime": "2026-12-05T18:55:25.024381+00:00",
       "hasSource": true
     },
     {
@@ -1872,7 +1913,7 @@
         "verification"
       ],
       "wordCount": 768,
-      "mtime": "2026-11-25T09:35:15.414179+00:00",
+      "mtime": "2026-12-05T18:55:25.881461+00:00",
       "hasSource": true
     },
     {
@@ -1892,7 +1933,7 @@
         "launch"
       ],
       "wordCount": 383,
-      "mtime": "2026-11-25T09:36:11.362464+00:00",
+      "mtime": "2026-12-05T18:55:53.831102+00:00",
       "hasSource": true
     },
     {
@@ -1912,7 +1953,7 @@
         "engineering"
       ],
       "wordCount": 294,
-      "mtime": "2026-11-25T09:35:46.182343+00:00",
+      "mtime": "2026-12-05T18:55:03.934517+00:00",
       "hasSource": true
     },
     {
@@ -1932,7 +1973,7 @@
         "ads"
       ],
       "wordCount": 255,
-      "mtime": "2026-11-25T09:36:12.226468+00:00",
+      "mtime": "2026-12-05T18:55:49.306150+00:00",
       "hasSource": true
     },
     {
@@ -1948,7 +1989,7 @@
         "shorts"
       ],
       "wordCount": 703,
-      "mtime": "2026-11-25T09:35:47.634350+00:00",
+      "mtime": "2026-12-05T18:55:05.133451+00:00",
       "hasSource": false
     },
     {
@@ -1972,7 +2013,7 @@
         "recommendations"
       ],
       "wordCount": 926,
-      "mtime": "2026-11-25T09:35:24.818233+00:00",
+      "mtime": "2026-12-05T18:55:35.251254+00:00",
       "hasSource": true
     },
     {
@@ -1992,7 +2033,7 @@
         "cold"
       ],
       "wordCount": 1235,
-      "mtime": "2026-11-25T09:35:44.990337+00:00",
+      "mtime": "2026-12-05T18:55:02.747288+00:00",
       "hasSource": true
     },
     {
@@ -2007,7 +2048,7 @@
         "verification"
       ],
       "wordCount": 1030,
-      "mtime": "2026-12-01T12:17:32.086014+00:00",
+      "mtime": "2026-12-05T18:55:56.194849+00:00",
       "hasSource": true
     },
     {
@@ -2030,7 +2071,7 @@
         "short"
       ],
       "wordCount": 814,
-      "mtime": "2026-12-04T12:11:45.674290+00:00",
+      "mtime": "2026-12-05T18:55:56.199492+00:00",
       "hasSource": true
     },
     {
@@ -2050,7 +2091,7 @@
         "outreach"
       ],
       "wordCount": 793,
-      "mtime": "2026-11-25T09:36:16.726490+00:00",
+      "mtime": "2026-12-05T18:55:17.091842+00:00",
       "hasSource": true
     }
   ]

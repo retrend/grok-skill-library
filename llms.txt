@@ -1,6 +1,6 @@
 # Grok Bot Skill Library
 
-> 103 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
+> 105 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
 > Each skill is a Markdown file with YAML front matter (name, description) and step-by-step instructions.
 
 ## How to use this library
@@ -14,7 +14,7 @@
 
 All skills in one file: https://retrend.github.io/grok-skill-library/llms-full.txt
 Human browser with search: https://retrend.github.io/grok-skill-library/
-Last skill update: 2026-12-04
+Last skill update: 2026-12-05
 
 ## WebMCP tools
 
@@ -107,6 +107,7 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [run-a-music-release-promo-checklist](https://retrend.github.io/grok-skill-library/skills/run-a-music-release-promo-checklist.md): Use this when planning and running promotion for a single or EP release — an 8-week phased checklist from distribution and rights setup through pre-saves, pitching, release-day activation, post-release follow-ups, value-first Reddit/Discord promo, and a T+4-week performance review.
 - [run-a-performance-based-ugc-creator-program](https://retrend.github.io/grok-skill-library/skills/run-a-performance-based-ugc-creator-program.md): Use this when building or scaling a paid-ads UGC creator program on a performance model (pay % of ad spend or GMV plus a smart retainer): recruit a few intent-based creators, build culture, scale 5→10→20→40, add referrals, and avoid Meta's similarity clustering.
 - [run-abm-paid-media-from-claude-code-ads-engineer](https://retrend.github.io/grok-skill-library/skills/run-abm-paid-media-from-claude-code-ads-engineer.md): Use this when one person runs B2B paid media and ABM across LinkedIn, Meta and Google from Claude Code: a tiered account list, exclusions and identifiers, 3 agents plus reporting skills, 1:1 LinkedIn ads with a value page per account, ads-plus-outbound gating, an approval gate, and a 30-day plan.
+- [run-an-animated-character-reels-account-with-gem](https://retrend.github.io/grok-skill-library/skills/run-an-animated-character-reels-account-with-gem.md): Use this when starting an Instagram plus Facebook account of short animated reels starring one original character in a niche: hand warm-up, a character turnaround, a code-built animation rig, a weekly reels skill remaking proven formats, drafted scheduling and a Sunday review.
 - [run-gtm-research-as-a-three-hour-sparring-sessio](https://retrend.github.io/grok-skill-library/skills/run-gtm-research-as-a-three-hour-sparring-sessio.md): Use this when you need a first go-to-market hypothesis from raw competitor, earnings, review and forum material, and you want an LLM as a sparring partner rather than a summariser.
 - [run-seo-from-claude-code-with-two-api-keys](https://retrend.github.io/grok-skill-library/skills/run-seo-from-claude-code-with-two-api-keys.md): Use this when a SaaS or service business wants keyword research, a content calendar, per-vertical landing pages and a competitor link-building list from Claude Code, using a Keywords Everywhere key and a DataForSEO key.
 - [run-simple-cbo-meta-ads-and-test-messages-cheap](https://retrend.github.io/grok-skill-library/skills/run-simple-cbo-meta-ads-and-test-messages-cheap.md): Use this when an ecommerce or lead-gen advertiser wants a simple Meta campaign structure, cheap message tests as native ads, then rebuilds of winners as richer formats, plus new-country duplicates and buyer groups mined from reviews.
@@ -120,6 +121,7 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [stand-up-buzz-agent-workspace](https://retrend.github.io/grok-skill-library/skills/stand-up-buzz-agent-workspace.md): Use this when standing up a self-hosted Buzz workspace (block/buzz) so humans and AI agents share channels, search, Git, and automations on a relay you control.
 - [steer-creative-work-away-from-the-default-pick](https://retrend.github.io/grok-skill-library/skills/steer-creative-work-away-from-the-default-pick.md): Use this when a creative choice is left to you (names, slogans, hooks, ideas, poster or thumbnail looks, colour, layout, page or app design) or when work reads as generic, safe or 'typical AI'. Not for code, bug fixes or choices already made.
 - [steer-meta-ads-with-creatives-events-and-a-weekl](https://retrend.github.io/grok-skill-library/skills/steer-meta-ads-with-creatives-events-and-a-weekl.md): Use this when you run Meta (Facebook and Instagram) ads and need the current Andromeda and Advantage+ playbook: target with distinct creatives, send purchases through the Conversions API, optimise for the sale or a qualified lead, drop retired interest stacks, give each ad set enough events to learn, and run a weekly checklist.
+- [swap-vague-ui-prompts-for-precise-design-terms](https://retrend.github.io/grok-skill-library/skills/swap-vague-ui-prompts-for-precise-design-terms.md): Use this when asking an AI to build or fix an app or page UI, to replace vague words like clean, modern or nicer with named design rules: hierarchy, 8-point grid, type scale, one accent colour, contrast, empty and loading states, affordance and restraint.
 - [test-whether-ai-assistants-relay-an-ai-only-offe](https://retrend.github.io/grok-skill-library/skills/test-whether-ai-assistants-relay-an-ai-only-offe.md): Use this when you want to measure which AI assistants (Claude, ChatGPT, Perplexity) read your site and pass a specific offer or message on to buyers, and which page format they pick up best.
 - [track-which-ai-prompts-bring-you-customers](https://retrend.github.io/grok-skill-library/skills/track-which-ai-prompts-bring-you-customers.md): Use this when a product or service wants to learn how buyers find it through ChatGPT, Claude, Gemini or Perplexity, and to turn those exact prompts into tracking, comparison pages, gap outreach and an AI info page (Tally's playbook). Use with Steven's SEO and AEO Bible.
 - [treat-verification-as-critical-infrastructure](https://retrend.github.io/grok-skill-library/skills/treat-verification-as-critical-infrastructure.md): Use this when creating or maintaining an agent verification skill with pstack (/create-verification-skill, Build the Lever CLI, Feature Map, /maintain-verification-skill), preferring cloud agents over worktrees, or using verification in feature/perf/feedback loops.
