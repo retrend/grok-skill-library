@@ -1,6 +1,6 @@
 # Grok Bot Skill Library
 
-> 112 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
+> 113 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
 > Each skill is a Markdown file with YAML front matter (name, description) and step-by-step instructions.
 
 ## How to use this library
@@ -14,7 +14,7 @@
 
 All skills in one file: https://retrend.github.io/grok-skill-library/llms-full.txt
 Human browser with search: https://retrend.github.io/grok-skill-library/
-Last skill update: 2026-12-09
+Last skill update: 2026-12-10
 
 ## WebMCP tools
 
@@ -82,6 +82,7 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [linkedin-engagers-to-tiered-outbound](https://retrend.github.io/grok-skill-library/skills/linkedin-engagers-to-tiered-outbound.md): Use this when building a LinkedIn outbound list from post engagers with Claude Code + Apify + Origami — scrape, tier, and launch Tier 1 sequences. Full runnable prompts are in this skill.
 - [make-antigravity-agents-prove-every-change-with](https://retrend.github.io/grok-skill-library/skills/make-antigravity-agents-prove-every-change-with.md): Use this when an Antigravity (or similar) coding agent's work needs proof before you merge it: grounded docs, a signed plan, a Deny list, a Stop hook that blocks "done" on red tests, a browser check, a test-weakening review, a security sweep and a headless JSON receipt.
 - [make-code-drawn-old-cartoon-shorts-from-a-story](https://retrend.github.io/grok-skill-library/skills/make-code-drawn-old-cartoon-shorts-from-a-story.md): Use this when you want a coding agent to turn a story into a vertical animated short in an old hand-inked cartoon-cel style drawn entirely in code (Python, SVG, ffmpeg), with no AI image or video generators and approval gates at script, design sheet and shot list.
+- [make-sprite-frames-with-a-matched-spectrogram](https://retrend.github.io/grok-skill-library/skills/make-sprite-frames-with-a-matched-spectrogram.md): Use this when you want one image model call (the post uses Nano Banana 3) to produce a 9-frame pixel-art sprite sheet and, in the same image, a spectrogram of the sound that goes with those frames, timed so each sound lines up with the frame where it happens.
 - [make-trust-heavy-finance-shorts-from-a-lesson-ba](https://retrend.github.io/grok-skill-library/skills/make-trust-heavy-finance-shorts-from-a-lesson-ba.md): Use this when producing faceless short-form finance videos (YouTube Shorts and similar) from a body of finance material, with proof-showing visuals, an older trusted voice, and a prediction-tracker series, for audience growth or financial services lead gen.
 - [master-ai-content-then-hand-production-to-an-age](https://retrend.github.io/grok-skill-library/skills/master-ai-content-then-hand-production-to-an-age.md): Use this when building AI ad/content production from scratch into an agent-run pipeline — lock one image + one video model, ship daily, log prompts/steps, then teach Codex/Claude Code the workflow until a script becomes a finished upload-ready edit.
 - [memory-dream](https://retrend.github.io/grok-skill-library/skills/memory-dream.md): Use this for a scheduled memory-curation pass across a user's Grok Bots: read a window of past transcripts, verify, enrich and tidy what the bots remember, and write one reviewable proposal of memory adds and removes, each with a reason and source. Follows Anthropic's Dreams docs and its 'Dreaming with a dynamic workflow' cookbook. Proposes only; it never changes live memory.
