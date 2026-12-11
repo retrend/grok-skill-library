@@ -1,6 +1,6 @@
 # Grok Bot Skill Library
 
-> 113 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
+> 114 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
 > Each skill is a Markdown file with YAML front matter (name, description) and step-by-step instructions.
 
 ## How to use this library
@@ -14,7 +14,7 @@
 
 All skills in one file: https://retrend.github.io/grok-skill-library/llms-full.txt
 Human browser with search: https://retrend.github.io/grok-skill-library/
-Last skill update: 2026-12-10
+Last skill update: 2026-12-11
 
 ## WebMCP tools
 
@@ -135,6 +135,7 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [tune-a-local-ai-model-to-your-machine-in-one-hou](https://retrend.github.io/grok-skill-library/skills/tune-a-local-ai-model-to-your-machine-in-one-hou.md): Use this when a local model runs slowly or won't load in Ollama, LM Studio or packaged llama.cpp, or a new open model just dropped: audit the machine, find its memory wall, do the fit math, and have a coding agent build from source and tune one flag at a time against a fixed benchmark.
 - [turn-launch-post-replies-into-personalized-produ](https://retrend.github.io/grok-skill-library/skills/turn-launch-post-replies-into-personalized-produ.md): Use this when launching a product on X whose output can be personalized (video, image, copy, audit) and you want the reply section to become a live demo that drives signups.
 - [turn-pr-smells-into-lasting-rules](https://retrend.github.io/grok-skill-library/skills/turn-pr-smells-into-lasting-rules.md): Use this when acting as codebase gardener — watching the PR stream for recurring smells and converting each weed into a rule or hard constraint so agent-era slop cannot grow back.
+- [vote-on-outputs-side-by-side-without-labels](https://retrend.github.io/grok-skill-library/skills/vote-on-outputs-side-by-side-without-labels.md): Use this when you want to improve a skill, prompt or output and "make it better" keeps giving vague results. Have the agent generate several versions of the same task and build a small local app where you compare them side by side without labels, vote, tag and comment. Then use those votes as concrete feedback for the next version.
 - [warehouse-meta-ads-api-for-mutations-only](https://retrend.github.io/grok-skill-library/skills/warehouse-meta-ads-api-for-mutations-only.md): Use this when Meta/Facebook Ads MCP or Marketing API work is burning tokens or hitting rate limits — analyze from a warehouse and reserve the API for account mutations only.
 - [willow-phase-youtube-playbook](https://retrend.github.io/grok-skill-library/skills/willow-phase-youtube-playbook.md): Use this when Willow Phase packages, schedules, reviews or measures an ambient music single on YouTube, to know which saved YouTube skills apply, how to adapt them to short instrumental releases, and which tactics to skip.
 - [win-long-tail-ai-recommendations-with-narrow-q-a](https://retrend.github.io/grok-skill-library/skills/win-long-tail-ai-recommendations-with-narrow-q-a.md): Use this when a new or small brand can't break into AI assistants' answers for broad "best X" questions and you want to get named for narrow, problem-specific questions instead, measure which assistants pick it up, and optionally scale the winners into many pages with AI.

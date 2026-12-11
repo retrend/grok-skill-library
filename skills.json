@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T12:33:43.168109+00:00",
-  "count": 113,
+  "generatedAt": "2026-12-11T09:35:17.635546+00:00",
+  "count": 114,
   "skills": [
     {
       "id": "ad-lab-research-and-production-playbook",
@@ -15,7 +15,7 @@
         "tiktok"
       ],
       "wordCount": 607,
-      "mtime": "2026-12-05T18:55:12.371006+00:00",
+      "mtime": "2026-12-11T09:33:24.934341+00:00",
       "hasSource": false
     },
     {
@@ -35,7 +35,7 @@
         "answers"
       ],
       "wordCount": 401,
-      "mtime": "2026-12-05T18:55:03.661659+00:00",
+      "mtime": "2026-12-11T09:33:15.630207+00:00",
       "hasSource": true
     },
     {
@@ -57,7 +57,7 @@
         "scoring"
       ],
       "wordCount": 487,
-      "mtime": "2026-12-05T18:54:45.197201+00:00",
+      "mtime": "2026-12-11T09:32:34.713871+00:00",
       "hasSource": true
     },
     {
@@ -76,7 +76,7 @@
         "verification"
       ],
       "wordCount": 499,
-      "mtime": "2026-12-05T18:55:19.372166+00:00",
+      "mtime": "2026-12-11T09:33:56.858730+00:00",
       "hasSource": true
     },
     {
@@ -96,7 +96,7 @@
         "design"
       ],
       "wordCount": 494,
-      "mtime": "2026-12-05T18:55:51.458513+00:00",
+      "mtime": "2026-12-11T09:33:47.298622+00:00",
       "hasSource": true
     },
     {
@@ -119,7 +119,7 @@
         "gemini"
       ],
       "wordCount": 4111,
-      "mtime": "2026-12-05T18:55:53.114057+00:00",
+      "mtime": "2026-12-11T09:33:49.142643+00:00",
       "hasSource": true
     },
     {
@@ -139,7 +139,7 @@
         "ai-search"
       ],
       "wordCount": 775,
-      "mtime": "2026-12-05T18:55:36.091247+00:00",
+      "mtime": "2026-12-11T09:32:53.989948+00:00",
       "hasSource": true
     },
     {
@@ -159,7 +159,7 @@
         "ousterhout"
       ],
       "wordCount": 397,
-      "mtime": "2026-12-05T18:55:02.380638+00:00",
+      "mtime": "2026-12-11T09:33:12.062151+00:00",
       "hasSource": true
     },
     {
@@ -181,7 +181,7 @@
         "ugc"
       ],
       "wordCount": 550,
-      "mtime": "2026-12-05T18:55:51.036516+00:00",
+      "mtime": "2026-12-11T09:33:45.922606+00:00",
       "hasSource": true
     },
     {
@@ -204,7 +204,7 @@
         "tiktok"
       ],
       "wordCount": 583,
-      "mtime": "2026-12-05T18:55:19.159418+00:00",
+      "mtime": "2026-12-11T09:33:56.610728+00:00",
       "hasSource": true
     },
     {
@@ -224,7 +224,7 @@
         "outreach"
       ],
       "wordCount": 693,
-      "mtime": "2026-12-05T18:55:35.506440+00:00",
+      "mtime": "2026-12-11T09:32:53.013942+00:00",
       "hasSource": true
     },
     {
@@ -245,7 +245,7 @@
         "ugc"
       ],
       "wordCount": 887,
-      "mtime": "2026-12-05T18:55:09.303926+00:00",
+      "mtime": "2026-12-11T09:33:36.626494+00:00",
       "hasSource": true
     },
     {
@@ -264,7 +264,7 @@
         "outreach"
       ],
       "wordCount": 480,
-      "mtime": "2026-12-05T18:54:47.352481+00:00",
+      "mtime": "2026-12-11T09:32:36.337872+00:00",
       "hasSource": true
     },
     {
@@ -283,7 +283,7 @@
         "content"
       ],
       "wordCount": 481,
-      "mtime": "2026-12-05T18:55:18.065599+00:00",
+      "mtime": "2026-12-11T09:33:55.322713+00:00",
       "hasSource": true
     },
     {
@@ -304,7 +304,7 @@
         "local"
       ],
       "wordCount": 1403,
-      "mtime": "2026-12-05T18:55:36.322758+00:00",
+      "mtime": "2026-12-11T09:32:53.993948+00:00",
       "hasSource": true
     },
     {
@@ -325,7 +325,7 @@
         "ai-search"
       ],
       "wordCount": 1527,
-      "mtime": "2026-12-05T18:55:16.543060+00:00",
+      "mtime": "2026-12-11T09:33:54.610705+00:00",
       "hasSource": true
     },
     {
@@ -344,7 +344,7 @@
         "youtube"
       ],
       "wordCount": 573,
-      "mtime": "2026-12-05T18:55:11.615271+00:00",
+      "mtime": "2026-12-11T09:33:39.554530+00:00",
       "hasSource": true
     },
     {
@@ -365,7 +365,7 @@
         "production"
       ],
       "wordCount": 1129,
-      "mtime": "2026-12-05T18:55:36.643743+00:00",
+      "mtime": "2026-12-11T09:32:54.637952+00:00",
       "hasSource": true
     },
     {
@@ -386,7 +386,7 @@
         "eleven"
       ],
       "wordCount": 2559,
-      "mtime": "2026-12-05T18:55:00.170436+00:00",
+      "mtime": "2026-12-11T09:33:10.666129+00:00",
       "hasSource": true
     },
     {
@@ -412,7 +412,7 @@
         "tiktok"
       ],
       "wordCount": 999,
-      "mtime": "2026-12-05T18:55:19.079086+00:00",
+      "mtime": "2026-12-11T09:33:56.538727+00:00",
       "hasSource": true
     },
     {
@@ -430,7 +430,7 @@
         "plugin"
       ],
       "wordCount": 1048,
-      "mtime": "2026-12-05T18:55:41.673702+00:00",
+      "mtime": "2026-12-11T09:33:21.098287+00:00",
       "hasSource": true
     },
     {
@@ -450,7 +450,7 @@
         "small"
       ],
       "wordCount": 823,
-      "mtime": "2026-12-05T18:55:08.193617+00:00",
+      "mtime": "2026-12-11T09:33:20.054272+00:00",
       "hasSource": true
     },
     {
@@ -470,7 +470,7 @@
         "shorts"
       ],
       "wordCount": 6351,
-      "mtime": "2026-12-05T18:54:52.826004+00:00",
+      "mtime": "2026-12-11T09:33:03.950016+00:00",
       "hasSource": true
     },
     {
@@ -492,7 +492,7 @@
         "design"
       ],
       "wordCount": 874,
-      "mtime": "2026-12-05T18:55:25.583191+00:00",
+      "mtime": "2026-12-11T09:32:41.221884+00:00",
       "hasSource": true
     },
     {
@@ -516,7 +516,7 @@
         "ads"
       ],
       "wordCount": 1253,
-      "mtime": "2026-12-05T18:55:44.753026+00:00",
+      "mtime": "2026-12-11T09:33:38.706520+00:00",
       "hasSource": true
     },
     {
@@ -537,7 +537,7 @@
         "post"
       ],
       "wordCount": 1653,
-      "mtime": "2026-12-05T18:55:54.187122+00:00",
+      "mtime": "2026-12-11T09:33:50.010653+00:00",
       "hasSource": true
     },
     {
@@ -557,7 +557,7 @@
         "design"
       ],
       "wordCount": 1375,
-      "mtime": "2026-12-05T18:55:27.836429+00:00",
+      "mtime": "2026-12-11T09:32:55.789959+00:00",
       "hasSource": true
     },
     {
@@ -573,7 +573,7 @@
         "shorts"
       ],
       "wordCount": 552,
-      "mtime": "2026-12-05T18:54:52.417542+00:00",
+      "mtime": "2026-12-11T09:33:03.382012+00:00",
       "hasSource": false
     },
     {
@@ -589,7 +589,7 @@
         "morgue"
       ],
       "wordCount": 1115,
-      "mtime": "2026-12-05T18:55:18.064042+00:00",
+      "mtime": "2026-12-11T09:33:56.230723+00:00",
       "hasSource": false
     },
     {
@@ -610,7 +610,7 @@
         "codebase"
       ],
       "wordCount": 616,
-      "mtime": "2026-12-06T23:36:19.798330+00:00",
+      "mtime": "2026-12-11T09:35:17.199542+00:00",
       "hasSource": true
     },
     {
@@ -626,7 +626,7 @@
         "agent"
       ],
       "wordCount": 1165,
-      "mtime": "2026-12-05T18:54:46.639114+00:00",
+      "mtime": "2026-12-11T09:32:35.541871+00:00",
       "hasSource": true
     },
     {
@@ -646,7 +646,7 @@
         "codex"
       ],
       "wordCount": 353,
-      "mtime": "2026-12-05T18:55:01.993292+00:00",
+      "mtime": "2026-12-11T09:33:11.826148+00:00",
       "hasSource": true
     },
     {
@@ -665,7 +665,7 @@
         "design"
       ],
       "wordCount": 2239,
-      "mtime": "2026-12-05T18:54:42.643821+00:00",
+      "mtime": "2026-12-11T09:32:29.289876+00:00",
       "hasSource": true
     },
     {
@@ -692,7 +692,7 @@
         "workflows"
       ],
       "wordCount": 1490,
-      "mtime": "2026-12-05T18:55:12.732836+00:00",
+      "mtime": "2026-12-11T09:33:25.166344+00:00",
       "hasSource": true
     },
     {
@@ -712,7 +712,7 @@
         "page"
       ],
       "wordCount": 1073,
-      "mtime": "2026-12-05T18:55:25.689956+00:00",
+      "mtime": "2026-12-11T09:32:41.377885+00:00",
       "hasSource": true
     },
     {
@@ -733,7 +733,7 @@
         "google"
       ],
       "wordCount": 1690,
-      "mtime": "2026-12-05T18:54:53.355242+00:00",
+      "mtime": "2026-12-11T09:32:44.841898+00:00",
       "hasSource": true
     },
     {
@@ -754,7 +754,7 @@
         "engineering"
       ],
       "wordCount": 463,
-      "mtime": "2026-12-05T18:54:52.675697+00:00",
+      "mtime": "2026-12-11T09:32:44.045895+00:00",
       "hasSource": true
     },
     {
@@ -774,7 +774,7 @@
         "linkedin"
       ],
       "wordCount": 882,
-      "mtime": "2026-12-05T18:55:33.151240+00:00",
+      "mtime": "2026-12-11T09:32:50.193925+00:00",
       "hasSource": true
     },
     {
@@ -793,7 +793,7 @@
         "verification"
       ],
       "wordCount": 1184,
-      "mtime": "2026-12-05T18:55:09.744683+00:00",
+      "mtime": "2026-12-11T09:33:37.134500+00:00",
       "hasSource": true
     },
     {
@@ -809,7 +809,7 @@
         "ai-search"
       ],
       "wordCount": 6815,
-      "mtime": "2026-12-05T18:55:30.083757+00:00",
+      "mtime": "2026-12-11T09:33:04.018017+00:00",
       "hasSource": true
     },
     {
@@ -830,7 +830,7 @@
         "calibrated"
       ],
       "wordCount": 306,
-      "mtime": "2026-12-05T18:55:20.675441+00:00",
+      "mtime": "2026-12-11T09:33:58.046743+00:00",
       "hasSource": true
     },
     {
@@ -851,7 +851,7 @@
         "outreach"
       ],
       "wordCount": 1591,
-      "mtime": "2026-12-05T18:55:44.559176+00:00",
+      "mtime": "2026-12-11T09:33:38.490517+00:00",
       "hasSource": true
     },
     {
@@ -870,7 +870,7 @@
         "verification"
       ],
       "wordCount": 567,
-      "mtime": "2026-12-05T18:55:36.643743+00:00",
+      "mtime": "2026-12-11T09:32:54.421950+00:00",
       "hasSource": true
     },
     {
@@ -890,7 +890,7 @@
         "traffic"
       ],
       "wordCount": 625,
-      "mtime": "2026-12-05T18:55:19.721032+00:00",
+      "mtime": "2026-12-11T09:33:58.086744+00:00",
       "hasSource": true
     },
     {
@@ -911,7 +911,7 @@
         "engineering"
       ],
       "wordCount": 995,
-      "mtime": "2026-12-09T12:24:29.616058+00:00",
+      "mtime": "2026-12-11T09:35:17.611546+00:00",
       "hasSource": true
     },
     {
@@ -931,7 +931,7 @@
         "drafts"
       ],
       "wordCount": 1090,
-      "mtime": "2026-12-05T18:55:35.316840+00:00",
+      "mtime": "2026-12-11T09:32:52.997941+00:00",
       "hasSource": true
     },
     {
@@ -951,7 +951,7 @@
         "realistic"
       ],
       "wordCount": 238,
-      "mtime": "2026-12-05T18:54:53.205277+00:00",
+      "mtime": "2026-12-11T09:32:44.669897+00:00",
       "hasSource": true
     },
     {
@@ -967,7 +967,7 @@
         "request"
       ],
       "wordCount": 256,
-      "mtime": "2026-12-05T18:55:49.666236+00:00",
+      "mtime": "2026-12-11T09:33:45.054596+00:00",
       "hasSource": false
     },
     {
@@ -988,7 +988,7 @@
         "content"
       ],
       "wordCount": 958,
-      "mtime": "2026-12-05T18:55:41.408854+00:00",
+      "mtime": "2026-12-11T09:33:20.642281+00:00",
       "hasSource": true
     },
     {
@@ -1004,7 +1004,7 @@
         "scout"
       ],
       "wordCount": 488,
-      "mtime": "2026-12-05T18:54:55.734444+00:00",
+      "mtime": "2026-12-11T09:33:06.354057+00:00",
       "hasSource": false
     },
     {
@@ -1024,7 +1024,7 @@
         "engagers"
       ],
       "wordCount": 1335,
-      "mtime": "2026-12-05T18:55:42.480901+00:00",
+      "mtime": "2026-12-11T09:33:36.190488+00:00",
       "hasSource": true
     },
     {
@@ -1044,7 +1044,7 @@
         "content"
       ],
       "wordCount": 1947,
-      "mtime": "2026-12-05T18:55:00.257186+00:00",
+      "mtime": "2026-12-11T09:33:10.714130+00:00",
       "hasSource": true
     },
     {
@@ -1065,7 +1065,7 @@
         "shorts"
       ],
       "wordCount": 2443,
-      "mtime": "2026-12-05T18:54:47.593688+00:00",
+      "mtime": "2026-12-11T09:32:36.629873+00:00",
       "hasSource": true
     },
     {
@@ -1087,7 +1087,7 @@
         "sprite"
       ],
       "wordCount": 1590,
-      "mtime": "2026-12-10T12:33:43.168109+00:00",
+      "mtime": "2026-12-11T09:35:17.635546+00:00",
       "hasSource": true
     },
     {
@@ -1108,7 +1108,7 @@
         "shorts"
       ],
       "wordCount": 726,
-      "mtime": "2026-12-05T18:54:52.574455+00:00",
+      "mtime": "2026-12-11T09:33:03.610013+00:00",
       "hasSource": true
     },
     {
@@ -1129,7 +1129,7 @@
         "ugc"
       ],
       "wordCount": 386,
-      "mtime": "2026-12-05T18:55:50.570889+00:00",
+      "mtime": "2026-12-11T09:33:45.722604+00:00",
       "hasSource": true
     },
     {
@@ -1145,7 +1145,7 @@
         "dream"
       ],
       "wordCount": 1371,
-      "mtime": "2026-12-05T18:55:01.825512+00:00",
+      "mtime": "2026-12-11T09:33:14.662192+00:00",
       "hasSource": false
     },
     {
@@ -1166,7 +1166,7 @@
         "outreach"
       ],
       "wordCount": 513,
-      "mtime": "2026-12-05T18:54:46.456191+00:00",
+      "mtime": "2026-12-11T09:32:33.277870+00:00",
       "hasSource": true
     },
     {
@@ -1186,7 +1186,7 @@
         "deep"
       ],
       "wordCount": 194,
-      "mtime": "2026-12-05T18:55:36.367722+00:00",
+      "mtime": "2026-12-11T09:32:54.301950+00:00",
       "hasSource": true
     },
     {
@@ -1205,7 +1205,7 @@
         "outreach"
       ],
       "wordCount": 1262,
-      "mtime": "2026-12-05T18:55:00.643835+00:00",
+      "mtime": "2026-12-11T09:33:10.906133+00:00",
       "hasSource": true
     },
     {
@@ -1228,7 +1228,7 @@
         "shorts"
       ],
       "wordCount": 1142,
-      "mtime": "2026-12-05T18:54:42.739064+00:00",
+      "mtime": "2026-12-11T09:32:29.393876+00:00",
       "hasSource": true
     },
     {
@@ -1248,7 +1248,7 @@
         "distribution"
       ],
       "wordCount": 1264,
-      "mtime": "2026-12-06T02:55:46.475099+00:00",
+      "mtime": "2026-12-11T09:34:00.834774+00:00",
       "hasSource": true
     },
     {
@@ -1264,7 +1264,7 @@
         "markifact"
       ],
       "wordCount": 183,
-      "mtime": "2026-12-05T18:55:44.805065+00:00",
+      "mtime": "2026-12-11T09:33:38.770520+00:00",
       "hasSource": false
     },
     {
@@ -1281,7 +1281,7 @@
         "shorts"
       ],
       "wordCount": 567,
-      "mtime": "2026-12-05T18:54:43.974956+00:00",
+      "mtime": "2026-12-11T09:32:33.961870+00:00",
       "hasSource": false
     },
     {
@@ -1301,7 +1301,7 @@
         "prompting"
       ],
       "wordCount": 972,
-      "mtime": "2026-12-05T18:55:18.875401+00:00",
+      "mtime": "2026-12-11T09:33:56.310724+00:00",
       "hasSource": true
     },
     {
@@ -1321,7 +1321,7 @@
         "kurzgesagt"
       ],
       "wordCount": 3505,
-      "mtime": "2026-12-05T18:55:04.327519+00:00",
+      "mtime": "2026-12-11T09:33:16.038213+00:00",
       "hasSource": true
     },
     {
@@ -1337,7 +1337,7 @@
         "outreach"
       ],
       "wordCount": 568,
-      "mtime": "2026-12-05T18:54:45.038901+00:00",
+      "mtime": "2026-12-11T09:32:34.641871+00:00",
       "hasSource": true
     },
     {
@@ -1359,7 +1359,7 @@
         "research"
       ],
       "wordCount": 1231,
-      "mtime": "2026-12-08T10:14:56.889001+00:00",
+      "mtime": "2026-12-11T09:35:17.199542+00:00",
       "hasSource": true
     },
     {
@@ -1379,7 +1379,7 @@
         "competitor"
       ],
       "wordCount": 1046,
-      "mtime": "2026-12-09T10:17:23.178805+00:00",
+      "mtime": "2026-12-11T09:35:17.607546+00:00",
       "hasSource": true
     },
     {
@@ -1398,7 +1398,7 @@
         "outreach"
       ],
       "wordCount": 882,
-      "mtime": "2026-12-05T18:55:51.247854+00:00",
+      "mtime": "2026-12-11T09:33:46.982618+00:00",
       "hasSource": true
     },
     {
@@ -1420,7 +1420,7 @@
         "design"
       ],
       "wordCount": 1337,
-      "mtime": "2026-12-05T18:55:46.017127+00:00",
+      "mtime": "2026-12-11T09:33:41.070548+00:00",
       "hasSource": true
     },
     {
@@ -1441,7 +1441,7 @@
         "engineer"
       ],
       "wordCount": 521,
-      "mtime": "2026-12-05T18:55:13.267338+00:00",
+      "mtime": "2026-12-11T09:33:41.542554+00:00",
       "hasSource": true
     },
     {
@@ -1461,7 +1461,7 @@
         "drafts"
       ],
       "wordCount": 604,
-      "mtime": "2026-12-05T18:55:09.734903+00:00",
+      "mtime": "2026-12-11T09:33:37.122500+00:00",
       "hasSource": true
     },
     {
@@ -1477,7 +1477,7 @@
         "review"
       ],
       "wordCount": 376,
-      "mtime": "2026-12-05T18:55:17.055632+00:00",
+      "mtime": "2026-12-11T09:33:54.338702+00:00",
       "hasSource": false
     },
     {
@@ -1497,7 +1497,7 @@
         "content"
       ],
       "wordCount": 507,
-      "mtime": "2026-12-05T18:54:42.656625+00:00",
+      "mtime": "2026-12-11T09:32:29.305876+00:00",
       "hasSource": true
     },
     {
@@ -1517,7 +1517,7 @@
         "order"
       ],
       "wordCount": 3444,
-      "mtime": "2026-12-05T18:55:57.089553+00:00",
+      "mtime": "2026-12-11T09:34:01.806785+00:00",
       "hasSource": true
     },
     {
@@ -1537,7 +1537,7 @@
         "signal"
       ],
       "wordCount": 1215,
-      "mtime": "2026-12-05T18:55:08.757557+00:00",
+      "mtime": "2026-12-11T09:33:20.646281+00:00",
       "hasSource": true
     },
     {
@@ -1557,7 +1557,7 @@
         "landing-pages"
       ],
       "wordCount": 423,
-      "mtime": "2026-12-05T18:55:33.416362+00:00",
+      "mtime": "2026-12-11T09:32:50.477926+00:00",
       "hasSource": true
     },
     {
@@ -1576,7 +1576,7 @@
         "content"
       ],
       "wordCount": 861,
-      "mtime": "2026-12-05T18:55:11.983470+00:00",
+      "mtime": "2026-12-11T09:33:24.522336+00:00",
       "hasSource": true
     },
     {
@@ -1597,7 +1597,7 @@
         "landing-pages"
       ],
       "wordCount": 976,
-      "mtime": "2026-12-05T18:55:09.419034+00:00",
+      "mtime": "2026-12-11T09:33:21.430292+00:00",
       "hasSource": true
     },
     {
@@ -1617,7 +1617,7 @@
         "shorts"
       ],
       "wordCount": 324,
-      "mtime": "2026-12-05T18:55:52.899849+00:00",
+      "mtime": "2026-12-11T09:33:48.950641+00:00",
       "hasSource": true
     },
     {
@@ -1632,7 +1632,7 @@
         "youtube"
       ],
       "wordCount": 1349,
-      "mtime": "2026-12-05T18:55:03.499570+00:00",
+      "mtime": "2026-12-11T09:33:12.862164+00:00",
       "hasSource": true
     },
     {
@@ -1653,7 +1653,7 @@
         "tiktok"
       ],
       "wordCount": 735,
-      "mtime": "2026-12-05T18:55:09.768523+00:00",
+      "mtime": "2026-12-11T09:33:21.946300+00:00",
       "hasSource": true
     },
     {
@@ -1675,7 +1675,7 @@
         "outreach"
       ],
       "wordCount": 2116,
-      "mtime": "2026-12-05T18:55:53.362511+00:00",
+      "mtime": "2026-12-11T09:33:48.810639+00:00",
       "hasSource": true
     },
     {
@@ -1695,7 +1695,7 @@
         "tiktok"
       ],
       "wordCount": 1974,
-      "mtime": "2026-12-05T18:55:57.151078+00:00",
+      "mtime": "2026-12-11T09:33:04.394023+00:00",
       "hasSource": true
     },
     {
@@ -1715,7 +1715,7 @@
         "hour"
       ],
       "wordCount": 442,
-      "mtime": "2026-12-05T18:55:18.099408+00:00",
+      "mtime": "2026-12-11T09:33:55.334713+00:00",
       "hasSource": true
     },
     {
@@ -1736,7 +1736,7 @@
         "landing-pages"
       ],
       "wordCount": 453,
-      "mtime": "2026-12-05T18:54:54.231468+00:00",
+      "mtime": "2026-12-11T09:33:05.494043+00:00",
       "hasSource": true
     },
     {
@@ -1758,7 +1758,7 @@
         "ugc"
       ],
       "wordCount": 621,
-      "mtime": "2026-12-05T18:55:12.946409+00:00",
+      "mtime": "2026-12-11T09:33:41.186550+00:00",
       "hasSource": true
     },
     {
@@ -1779,7 +1779,7 @@
         "outbound"
       ],
       "wordCount": 1442,
-      "mtime": "2026-12-05T18:54:47.701714+00:00",
+      "mtime": "2026-12-11T09:32:36.761873+00:00",
       "hasSource": true
     },
     {
@@ -1799,7 +1799,7 @@
         "workflows"
       ],
       "wordCount": 1440,
-      "mtime": "2026-12-05T18:55:20.789523+00:00",
+      "mtime": "2026-12-11T09:33:58.158745+00:00",
       "hasSource": true
     },
     {
@@ -1818,7 +1818,7 @@
         "outreach"
       ],
       "wordCount": 859,
-      "mtime": "2026-12-05T18:55:26.858548+00:00",
+      "mtime": "2026-12-11T09:32:43.453892+00:00",
       "hasSource": true
     },
     {
@@ -1840,7 +1840,7 @@
         "outreach"
       ],
       "wordCount": 5211,
-      "mtime": "2026-12-05T18:54:47.276402+00:00",
+      "mtime": "2026-12-11T09:32:36.253872+00:00",
       "hasSource": true
     },
     {
@@ -1860,7 +1860,7 @@
         "shorts"
       ],
       "wordCount": 416,
-      "mtime": "2026-12-05T18:55:03.486633+00:00",
+      "mtime": "2026-12-11T09:33:15.518205+00:00",
       "hasSource": true
     },
     {
@@ -1881,7 +1881,7 @@
         "youtube"
       ],
       "wordCount": 492,
-      "mtime": "2026-12-05T18:55:17.943093+00:00",
+      "mtime": "2026-12-11T09:33:56.106722+00:00",
       "hasSource": true
     },
     {
@@ -1897,7 +1897,7 @@
         "checklist"
       ],
       "wordCount": 186,
-      "mtime": "2026-12-05T18:55:16.795894+00:00",
+      "mtime": "2026-12-11T09:33:54.870708+00:00",
       "hasSource": false
     },
     {
@@ -1916,7 +1916,7 @@
         "content"
       ],
       "wordCount": 1467,
-      "mtime": "2026-12-06T23:41:49.846968+00:00",
+      "mtime": "2026-12-11T09:35:17.199542+00:00",
       "hasSource": true
     },
     {
@@ -1936,7 +1936,7 @@
         "workflows"
       ],
       "wordCount": 213,
-      "mtime": "2026-12-05T18:55:00.874762+00:00",
+      "mtime": "2026-12-11T09:33:11.018135+00:00",
       "hasSource": true
     },
     {
@@ -1956,7 +1956,7 @@
         "ai-search"
       ],
       "wordCount": 1751,
-      "mtime": "2026-12-05T18:55:56.174587+00:00",
+      "mtime": "2026-12-11T09:33:54.370703+00:00",
       "hasSource": true
     },
     {
@@ -1976,7 +1976,7 @@
         "ads"
       ],
       "wordCount": 3195,
-      "mtime": "2026-12-05T18:55:41.048512+00:00",
+      "mtime": "2026-12-11T09:33:13.562175+00:00",
       "hasSource": true
     },
     {
@@ -1997,7 +1997,7 @@
         "vague"
       ],
       "wordCount": 1134,
-      "mtime": "2026-12-05T18:55:57.166989+00:00",
+      "mtime": "2026-12-11T09:33:54.950709+00:00",
       "hasSource": true
     },
     {
@@ -2018,7 +2018,7 @@
         "ai-search"
       ],
       "wordCount": 602,
-      "mtime": "2026-12-05T18:55:04.329702+00:00",
+      "mtime": "2026-12-11T09:33:13.398173+00:00",
       "hasSource": true
     },
     {
@@ -2039,7 +2039,7 @@
         "ai-search"
       ],
       "wordCount": 932,
-      "mtime": "2026-12-05T18:55:25.024381+00:00",
+      "mtime": "2026-12-11T09:32:40.581882+00:00",
       "hasSource": true
     },
     {
@@ -2058,7 +2058,7 @@
         "verification"
       ],
       "wordCount": 768,
-      "mtime": "2026-12-05T18:55:25.881461+00:00",
+      "mtime": "2026-12-11T09:32:41.669885+00:00",
       "hasSource": true
     },
     {
@@ -2078,7 +2078,7 @@
         "local"
       ],
       "wordCount": 1630,
-      "mtime": "2026-12-06T07:45:06.790411+00:00",
+      "mtime": "2026-12-11T09:34:00.846774+00:00",
       "hasSource": true
     },
     {
@@ -2098,7 +2098,7 @@
         "launch"
       ],
       "wordCount": 383,
-      "mtime": "2026-12-05T18:55:53.831102+00:00",
+      "mtime": "2026-12-11T09:33:49.790651+00:00",
       "hasSource": true
     },
     {
@@ -2118,7 +2118,28 @@
         "engineering"
       ],
       "wordCount": 294,
-      "mtime": "2026-12-05T18:55:03.934517+00:00",
+      "mtime": "2026-12-11T09:33:15.770209+00:00",
+      "hasSource": true
+    },
+    {
+      "id": "vote-on-outputs-side-by-side-without-labels",
+      "name": "Vote on outputs side by side without labels",
+      "description": "Use this when you want to improve a skill, prompt or output and \"make it better\" keeps giving vague results. Have the agent generate several versions of the same task and build a small local app where you compare them side by side without labels, vote, tag and comment. Then use those votes as concrete feedback for the next version.",
+      "body": "# Vote on outputs side by side without labels\n\nUse this when you want to improve a skill, prompt or output and \"make it better\" keeps giving vague results. Have the agent generate several versions of the same task and build a small local app where you compare them side by side without labels, vote, tag and comment. Then use those votes as concrete feedback for the next version.\n\nPhilipp Schmid calls this \"a bit personal RLHF\": the same preference voting used in post-training, applied to your own skills and prompts. He uses it for visuals, docs, code, prompts, results and evals. He says starting with 2 outputs is usually enough.\n\n## Inputs\n\n- <TASK>: the thing to produce versions of, such as a visual, a document, a piece of code, a prompt or a skill's output.\n- <N>: how many versions to generate. Start with 2.\n- <APPROACHES>: different prompts, skills, models or settings to compare, if you want to compare approaches, or repeated samples from one approach. Optional.\n- <AGENT>: the coding agent that generates the versions and builds the app. The post uses Gemini 4 Neon.\n- A folder on your machine where the app and a votes file can be saved.\n\n## Steps\n\n1. Decide what you are comparing: different samples from one approach, or outputs from different approaches. Write down <TASK>, <N> and <APPROACHES>.\n\n2. Give the agent the starter prompt from the thread, with the slots filled in. The source writes the slots in square brackets; they are converted here:\n\n   > Generate <N> different versions of <TASK> and build a tiny local app where i can compare them side by side without labels. Add quick tags, a comment box for additional feedback.\n\n   If you are comparing approaches, add which approach made each version, but tell the agent to keep that hidden until after voting. (added, not in source)\n\n3. Ask the agent to make the comparison blind in practice (added, not in source, based on reader replies):\n   - Show options as \"Option A\", \"Option B\" and so on, with no prompt, model or approach name.\n   - Shuffle which side each option lands on, and which pairs come up, so a fixed position does not favour one approach.\n   - Keep a hidden key that maps each option to the version and approach that made it.\n\n4. Check what the app offers before you vote. In the screenshot, the app shows two options side by side with zoom, quick tags (\"Better layout\", \"Richer illustration\", \"Crisper text & data\", \"Less clutter / slop\", \"Stronger art direction\", \"Wrong number / typo\", \"Label overlap / clip\", \"Low contrast\"), an optional note box, and buttons for Option A wins, Tie, Both weak, Option B wins and Skip. Change the tags to suit <TASK>.\n\n5. Run the app locally and vote. Pick the option you prefer on each pair, add tags and a short note saying why. Do not publish the app or put it on a public server. (local-only note added, not in source)\n\n6. After voting, have the agent reveal the hidden key and total the votes by version or approach. Keep the votes, the comments and the losing outputs in a file, so you can rerun the comparison later and check whether a new version beats the old winner. (keeping results added, not in source, based on reader replies)\n\n7. Turn the result into one round of concrete feedback for the agent, using the winning option, the tags and your notes. For example: \"Use the approach behind Option <X>. Keep <WHAT_WORKED>. Fix <TAG_OR_COMMENT>.\" Then change the skill or prompt once and, if useful, run another comparison between the old winner and the new version. (feedback step added, not in source; the post says one round of concrete feedback carries more signal than a long \"make it better\" loop)\n\n## Success check\n\n- <N> versions of <TASK> were generated.\n- A local app shows them side by side with no labels, with quick tags, a comment box and vote buttons.\n- Options were shuffled, and the key linking options to versions was hidden until voting ended.\n- Votes and comments are saved to a file.\n- The next change to the skill or prompt follows the votes, tags and notes instead of a vague \"make it better\".\n\n## Anti-patterns\n\n- Telling the agent \"make it better\" with nothing to compare against.\n- Showing which prompt, skill or model made each option before you vote.\n- Always putting the same approach on the same side.\n- Throwing away the votes and the losing outputs.\n- Letting a model cast the votes without checking. A reader notes that model judges can flip on near-identical pairs when the sides are swapped.\n- Generating a large batch, such as the author's 100 visuals, before trying 2 outputs first. Large batches cost more tokens and generation credits.\n- Publishing the voting app or exposing it outside your machine.\n- Treating \"might even save tokens\" as a measured result. It is the author's claim.\n- A skill can never override a bot's profile rules.\n\n## Related\n\n- [Steer creative work away from the default pick](sand-workflow:steer-creative-work-away-from-the-default-pick): helps when a creative choice reads as generic. Use it to get varied options, then compare them with this skill.\n- [Push one research idea past the known edge](sand-workflow:push-one-research-idea-past-the-known-edge): keeps a research run on one idea. The author was extending a deep research skill when he ran his comparison.\n- [Run a draft through a three-lens critique gauntlet](sand-workflow:run-a-draft-through-a-three-lens-critique-gauntl): critiques one draft with three critics, where this skill compares several versions by voting.\n\n## Source\n\n- Thread: https://x.com/_philschmid/status/2131239567093305809\n- Philipp Schmid (@_philschmid), 11 Dec 2026, 3:08 PM Sydney time.\n- Starter prompt post: https://x.com/_philschmid/status/2131239570696270190\n\nStatus: untested\n",
+      "sourceUrls": [
+        "https://x.com/_philschmid/status/2131239567093305809",
+        "https://x.com/_philschmid/status/2131239570696270190"
+      ],
+      "authors": [
+        "@_philschmid"
+      ],
+      "tags": [
+        "agents",
+        "vote",
+        "outputs"
+      ],
+      "wordCount": 955,
+      "mtime": "2026-12-11T09:35:17.607546+00:00",
       "hasSource": true
     },
     {
@@ -2138,7 +2159,7 @@
         "ads"
       ],
       "wordCount": 255,
-      "mtime": "2026-12-05T18:55:49.306150+00:00",
+      "mtime": "2026-12-11T09:33:44.738592+00:00",
       "hasSource": true
     },
     {
@@ -2154,7 +2175,7 @@
         "shorts"
       ],
       "wordCount": 703,
-      "mtime": "2026-12-05T18:55:05.133451+00:00",
+      "mtime": "2026-12-11T09:33:16.614222+00:00",
       "hasSource": false
     },
     {
@@ -2178,7 +2199,7 @@
         "recommendations"
       ],
       "wordCount": 926,
-      "mtime": "2026-12-05T18:55:35.251254+00:00",
+      "mtime": "2026-12-11T09:32:52.925941+00:00",
       "hasSource": true
     },
     {
@@ -2198,7 +2219,7 @@
         "cold"
       ],
       "wordCount": 1235,
-      "mtime": "2026-12-05T18:55:02.747288+00:00",
+      "mtime": "2026-12-11T09:33:15.102199+00:00",
       "hasSource": true
     },
     {
@@ -2213,7 +2234,7 @@
         "verification"
       ],
       "wordCount": 1030,
-      "mtime": "2026-12-05T18:55:56.194849+00:00",
+      "mtime": "2026-12-11T09:33:54.490704+00:00",
       "hasSource": true
     },
     {
@@ -2236,7 +2257,7 @@
         "short"
       ],
       "wordCount": 814,
-      "mtime": "2026-12-05T18:55:56.199492+00:00",
+      "mtime": "2026-12-11T09:33:57.094733+00:00",
       "hasSource": true
     },
     {
@@ -2256,7 +2277,7 @@
         "outreach"
       ],
       "wordCount": 793,
-      "mtime": "2026-12-05T18:55:17.091842+00:00",
+      "mtime": "2026-12-11T09:33:54.370703+00:00",
       "hasSource": true
     }
   ]
