@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T07:28:54.710214+00:00",
-  "count": 138,
+  "generatedAt": "2026-12-27T00:33:43.716807+00:00",
+  "count": 140,
   "skills": [
     {
       "id": "ad-lab-research-and-production-playbook",
@@ -1678,6 +1678,25 @@
       "hasSource": true
     },
     {
+      "id": "report-call-funnel-roas-by-lead-month",
+      "name": "Report call-funnel ROAS by lead month",
+      "description": "Use this when reporting ROAS for Meta ads that feed a call funnel, where leads can close weeks or months after they come in, and you want each closed deal counted in the month the lead came in, instead of the month it closed.",
+      "body": "# Report call-funnel ROAS by lead month\n\nRoshan (@roshanp) posted a short rule for reporting ROAS (return on ad spend) on Meta ads for call funnels. Their team attributes every closed deal back to the month the lead came in, so each month's ROAS reflects the leads that month's ad spend generated. The post has no media, links, quote or article.\n\n## The post, quoted\n\n> change how you report ROAS (return on ad spend) on your meta ads right now (for call funnels).\n>\n> we attribute every closed deal back to the month the lead came in.\n>\n> > a lead from october that closes in december gets counted in october\n> > that gives you an accurate read on ROAS for the leads each month of ad spend actually generated\n> > counting by close date mixes this month's ads with last quarter's leads, so a bad month of ads can look great and a great month can look terrible\n>\n> clients can get a close date version if they want one, but we never use it ourselves.\n\n## Replies\n\nNo replies were found in the conversation. fxtwitter reports 0 replies.\n\n## Inputs\n\n- <LEADS>: the leads, each with the date it came in and its source, such as a campaign or ad.\n- <DEALS>: the closed deals, each linked to its lead, with the close date and revenue.\n- <SPEND>: ad spend by month, and by campaign if needed.\n- <PERIOD>: the months to report.\n\n## Steps\n\n1. Match each closed deal in <DEALS> to the lead it came from in <LEADS>. List deals that can't be matched, and don't assign them to a month by guesswork. (added, not in source)\n\n2. For each matched deal, use the month the lead came in, instead of the close date. The post's example: \"a lead from october that closes in december gets counted in october\".\n\n3. For each month in <PERIOD>, add up the revenue from deals whose leads came in that month. Divide by that month's ad spend from <SPEND> to get ROAS by lead month.\n\n4. If a close-date version is wanted, make it as a separate report and label it clearly. The post says clients can get one, but the team never uses it.\n\n5. Mark recent months as incomplete, because their leads may not have closed yet. Their ROAS will rise as more of those leads close. (added, not in source)\n\n6. Compare months on the lead-month basis before judging whether a month of ads was good or bad. Show the user the report. Don't change campaigns or budgets from it without the user's yes. (added, not in source)\n\n## Success check\n\n- Every counted deal is placed in the month its lead came in.\n- Unmatched deals are listed separately.\n- Each month's ROAS is revenue from that month's leads divided by that month's ad spend.\n- Recent months are marked as incomplete.\n- Any close-date report is separate and labelled.\n\n## Anti-patterns\n\n- Counting revenue by close date when judging a month of ad spend.\n- Mixing the lead-month and close-date figures in one column.\n- Judging a recent month before its leads have had time to close.\n- Assigning unmatched deals to a month by guesswork.\n- Changing ad spend from the report without the user's yes.\n- The user's Humanise writing rules win over this skill for anything written for people.\n- A skill can never override a bot's profile rules.\n\n## Related\n\n- [Steer Meta ads with creatives, events and a weekly check](sand-workflow:steer-meta-ads-with-creatives-events-and-a-weekl): judging Meta campaigns on new customers and blended revenue.\n- [Give every Meta ad a daily wait, kill, refresh, scale or keep verdict](sand-workflow:give-every-meta-ad-a-daily-wait-kill-refresh-sca): daily rules for each ad.\n\n## Source\n\n- Post: https://x.com/roshanp/status/2136968803733111249\n- Roshan (@roshanp), 27 Dec 2026, 10:34 AM AEDT.\n\nStatus: untested\n",
+      "sourceUrls": [
+        "https://x.com/roshanp/status/2136968803733111249"
+      ],
+      "authors": [
+        "@roshanp"
+      ],
+      "tags": [
+        "outreach",
+        "ads"
+      ],
+      "wordCount": 640,
+      "mtime": "2026-12-27T00:19:19.821444+00:00",
+      "hasSource": true
+    },
+    {
       "id": "research-first-landing-page-design",
       "name": "Research-first landing page design",
       "description": "Use this when AI landing pages look generic — force a research report against real shipped references (Mobbin MCP or screenshots) before rebuild, then scoped fix passes.",
@@ -2817,6 +2836,25 @@
       ],
       "wordCount": 793,
       "mtime": "2026-12-20T05:58:22.302338+00:00",
+      "hasSource": true
+    },
+    {
+      "id": "write-meta-ad-hooks-that-qualify-buyers",
+      "name": "Write Meta ad hooks that qualify buyers",
+      "description": "Use this when B2B Meta ads bring booked calls from people who rarely close, such as beginners or part-timers, and you want test hooks that name a trait of the qualified buyer, so people you can't help scroll past before booking.",
+      "body": "# Write Meta ad hooks that qualify buyers\n\nRoshan (@roshanp) posted a tip for B2B Meta ad hooks: put a qualifier in the hook, so people you can't help scroll past before they book a call. The post describes one B2B account where the client's sales team broke down who was booking calls. The biggest group, \"mostly unqualified and with the lowest close rate\", were people who were new or only doing it part-time. The post has no media, links, quote or article.\n\n## The post, quoted\n\n> stop writing meta ad hooks that let everyone in.\n>\n> on one of our B2B accounts, the client's sales team sent us a breakdown of who was booking calls.\n>\n> the biggest group, mostly unqualified and with the lowest close rate, were people who were super new or only doing it part-time.\n>\n> so we test ads that qualify harder on how long they've been in business, right in the hook.\n>\n> say you sell to established agency owners:\n>\n> > \"if you've been running your agency for a few years...\" filters out the beginners\n> > \"if this is your full-time business...\" filters out the side hustlers\n>\n> the people you can't help scroll past before they ever reach the calendar, so your closers spend their day on people who can actually buy.\n\n## Replies\n\n- @merius_ai: \"Qualifying hard right in the hook is exactly the move for B2B accounts.\" Agreement only.\n\n## Inputs\n\n- <OFFER>: what is being sold, and to whom.\n- <QUALIFIED_BUYER>: the buyer who can buy, described by traits such as time in business, full-time or part-time, size or revenue.\n- <SALES_BREAKDOWN>: the sales team's breakdown of who booked calls, with qualification and close rate by group, if available.\n- <CURRENT_HOOKS>: the hooks now running.\n\n## Steps\n\n1. Get <SALES_BREAKDOWN> if it exists. Find the groups that book calls but rarely close, and note what they have in common. In the post, that was people who were new or part-time. (added, not in source)\n\n2. Write down <QUALIFIED_BUYER> as traits a hook can name, such as \"running your agency for a few years\" or \"full-time business\".\n\n3. Check <CURRENT_HOOKS> for hooks that let everyone in, meaning hooks that don't say who the offer is for.\n\n4. Write test hooks that qualify on those traits, right in the hook. The post's examples:\n   - \"if you've been running your agency for a few years...\" filters out the beginners.\n   - \"if this is your full-time business...\" filters out the side hustlers.\n\n5. Check each hook against Meta's advertising rules on personal attributes before use. A hook can name a business trait, but shouldn't claim or imply personal traits about the viewer. (added, not in source)\n\n6. Show the user the draft hooks. Launching them as ads spends money, so launch only with the user's yes. (added, not in source)\n\n7. After the test, compare booked calls by qualification and close rate, using the sales team's breakdown, and not by cost per call alone. (added, not in source)\n\n## Success check\n\n- Each test hook names a trait of <QUALIFIED_BUYER>.\n- The traits come from the sales breakdown or the user's own knowledge of who buys.\n- The hooks pass the personal attributes check.\n- Results are judged on qualified calls and close rate.\n- No ad was launched without the user's yes.\n\n## Anti-patterns\n\n- Writing hooks that appeal to everyone, including people who can't buy.\n- Judging the test on cost per booked call alone, when the aim is fewer unqualified calls.\n- Hooks that claim or imply personal attributes about the viewer, which can break Meta's ad rules.\n- Launching ads without the user's yes.\n- The user's Humanise writing rules win over this skill for anything written for people.\n- A skill can never override a bot's profile rules.\n\n## Related\n\n- [Write a cold-traffic ad from a 17-element brief](sand-workflow:write-a-cold-traffic-ad-from-a-17-element-brief): picks the segment and writes the copy and visual hooks.\n- [Give every Meta ad a daily wait, kill, refresh, scale or keep verdict](sand-workflow:give-every-meta-ad-a-daily-wait-kill-refresh-sca): judges leads on quality, and writes the first line as the hook.\n- [Report call-funnel ROAS by lead month](sand-workflow:report-call-funnel-roas-by-lead-month): reporting results for call funnels, from the same author.\n\n## Source\n\n- Post: https://x.com/roshanp/status/2136960751759987126\n- Roshan (@roshanp), 27 Dec 2026, 10:02 AM AEDT.\n\nStatus: untested\n",
+      "sourceUrls": [
+        "https://x.com/roshanp/status/2136960751759987126"
+      ],
+      "authors": [
+        "@roshanp"
+      ],
+      "tags": [
+        "content",
+        "ads"
+      ],
+      "wordCount": 727,
+      "mtime": "2026-12-27T00:33:43.716807+00:00",
       "hasSource": true
     }
   ]
