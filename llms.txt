@@ -1,6 +1,6 @@
 # Grok Bot Skill Library
 
-> 140 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
+> 141 reusable playbooks (skills) for marketing, content, SEO/AI search, outreach, ads, design and AI-agent workflows.
 > Each skill is a Markdown file with YAML front matter (name, description) and step-by-step instructions.
 
 ## How to use this library
@@ -14,7 +14,7 @@
 
 All skills in one file: https://retrend.github.io/grok-skill-library/llms-full.txt
 Human browser with search: https://retrend.github.io/grok-skill-library/
-Last skill update: 2026-12-27
+Last skill update: 2026-12-28
 
 ## WebMCP tools
 
@@ -141,6 +141,7 @@ They run in the page and only read this site's own files. Manifest: https://retr
 - [set-up-a-slow-turn-retro-hook-for-coding-agents](https://retrend.github.io/grok-skill-library/skills/set-up-a-slow-turn-retro-hook-for-coding-agents.md): Use this when a coding agent (Claude Code, Codex, Antigravity or similar) keeps wasting time on slow processes and you want a Stop hook that makes it diagnose and fix the slow default path after any turn of 10+ minutes of active work, with ROI logging.
 - [set-up-agent-governance-as-plumbing](https://retrend.github.io/grok-skill-library/skills/set-up-agent-governance-as-plumbing.md): Use this when a company already has a chatbot acceptable-use policy and now needs controls for background agents that write to real systems: provisioned accounts, read/propose/write permissions, named owners, a registry, logs that include denials, and shadow mode.
 - [set-up-google-antigravity-agent-teams-with-gemin](https://retrend.github.io/grok-skill-library/skills/set-up-google-antigravity-agent-teams-with-gemin.md): Use this when setting up Google Antigravity with Gemini 4 Neon: the 4 settings, which Gemini 4 model for which job, the 7 agent modes, a /swarm with verifier rules, a read-only reviewer, /learn and one automation, with optional Claude or GPT checkers and 10 ready prompts.
+- [set-up-three-decision-skills-for-a-project](https://retrend.github.io/grok-skill-library/skills/set-up-three-decision-skills-for-a-project.md): Use this when a project wants its agents to make more decisions on their own, and needs to write design principles, measurable project and subsystem goals, and an empirical check for new ideas, then evaluate them on past decisions before widening autonomy.
 - [shape-a-story-with-vonnegut-s-story-curves](https://retrend.github.io/grok-skill-library/skills/shape-a-story-with-vonnegut-s-story-curves.md): Use this when planning or reviewing a story, video script or brand video and you want to pick a story shape, sketch how the main character's fortune rises and falls from beginning to end, and check that the ending lands higher or lower than the start on purpose.
 - [ship-30-identical-shorts](https://retrend.github.io/grok-skill-library/skills/ship-30-identical-shorts.md): Use this when building faceless YouTube Shorts toward a measurable floor — lock one cheap template, ship 30 in the same shape, and optimize niche/idea/first-frame/pacing/ending in that order.
 - [ship-9-information-gain-assets-in-under-24-hours](https://retrend.github.io/grok-skill-library/skills/ship-9-information-gain-assets-in-under-24-hours.md): Use this when you need unique AI Search / AEO content fast — ship any of nine information-gain assets (dashboard screenshots, product walkthrough, specific reviews, before/after, named quotes, afternoon tests, first-party stats, real competitor tests, dated experiment timelines) in under 24 hours.
